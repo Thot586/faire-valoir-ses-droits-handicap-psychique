@@ -1,0 +1,2199 @@
+{
+ "titre": "Handicap psychique : faire valoir ses droits",
+ "sous_titre": "Comprendre, demander, vivre et se protéger en France.",
+ "public": "Étudiants, professionnels de santé et du social, personnes concernées.",
+ "piece": "balance",
+ "chapitres": [
+  {
+   "id": "comprendre",
+   "titre": "Comprendre le handicap psychique",
+   "piece": "boussole",
+   "objectifs": [
+    "Définir le handicap avec l’environnement de la personne.",
+    "Distinguer handicap psychique, déficience intellectuelle et difficultés cognitives.",
+    "Expliquer pourquoi les besoins varient dans le temps."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Un diagnostic suffit pour mesurer un handicap.",
+     "reponse": false,
+     "explication": "Le diagnostic seul ne suffit pas. L’évaluation regarde la vie réelle.",
+     "sources": [
+      "cnsa_guide"
+     ]
+    },
+    {
+     "affirmation": "La loi de 2005 a fait entrer le mot « psychique ».",
+     "reponse": true,
+     "explication": "Avant 2005, les textes nommaient surtout d’autres handicaps.",
+     "sources": [
+      "canneva2017"
+     ]
+    },
+    {
+     "affirmation": "Handicap psychique et déficience intellectuelle sont la même chose.",
+     "reponse": false,
+     "explication": "Avec un handicap psychique, les capacités intellectuelles sont en général préservées. Des difficultés de mémoire ou d’attention restent fréquentes.",
+     "sources": [
+      "handicapgouv",
+      "schaefer2013"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "M. D. a 34 ans.",
+     "Il vit avec une schizophrénie.",
+     "Il a un diplôme.",
+     "Il sort très peu de chez lui."
+    ],
+    "question": "Sa situation peut-elle relever d’un handicap ?",
+    "suite": [
+     "La semaine dernière, il a parlé longtemps et clairement.",
+     "Depuis 8 mois, il n’ouvre plus son courrier."
+    ],
+    "issue": [
+     "Une bonne conversation n’écarte pas un handicap.",
+     "L’évaluation regarde la vie quotidienne sur la durée.",
+     "Une demande à la maison du handicap est possible."
+    ],
+    "incertain": [
+     "Le taux d’incapacité reste à évaluer.",
+     "Les besoins peuvent changer avec le temps."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "Le handicap dépend aussi de l’environnement",
+     "texte": [
+      "L’Organisation mondiale de la santé classe le fonctionnement humain.",
+      "Sa classification de 2001 s’appelle la CIF.",
+      "La CIF regarde la santé et l’environnement de la personne."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Ce que la CIF regarde",
+      "centre": "La situation d’une personne",
+      "autour": [
+       "La santé",
+       "Les fonctions du corps",
+       "Les activités",
+       "La participation",
+       "L’environnement"
+      ]
+     },
+     "detail": {
+      "titre": "De la classification de 1980 à la CIF",
+      "texte": [
+       "CIF signifie Classification internationale du fonctionnement, du handicap et de la santé.",
+       "En 1980, l’OMS avait publié une classification des handicaps, appelée ICIDH en anglais.",
+       "La CIF de 2001 propose un modèle d’interaction entre la personne et son contexte.",
+       "Les 191 États membres de l’OMS l’ont approuvée le 22 mai 2001."
+      ]
+     },
+     "critique": {
+      "force": 1,
+      "texte": [
+       "La CIF est un cadre adopté par consensus. Ce n’est pas un résultat d’essai.",
+       "Elle décrit une situation. En France, les droits viennent de la loi et de l’évaluation de la MDPH."
+      ]
+     },
+     "sources": [
+      "oms_cif",
+      "ravaud2009"
+     ]
+    },
+    {
+     "titre": "La loi de 2005 définit le handicap",
+     "texte": [
+      "En France, la loi du 11 février 2005 définit le handicap.",
+      "Elle parle d’une limite dans la vie en société.",
+      "Cette limite est subie dans l’environnement de la personne."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Les 3 éléments de la définition",
+      "items": [
+       {
+        "titre": "Des fonctions altérées",
+        "texte": "De façon durable ou définitive"
+       },
+       {
+        "titre": "Un environnement",
+        "texte": "Le lieu de vie réel"
+       },
+       {
+        "titre": "Une limite",
+        "texte": "Dans les activités ou la participation"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les mots de l’article L114",
+      "texte": [
+       "L’article L114 du Code de l’action sociale et des familles vise « toute limitation d’activité ou restriction de participation ».",
+       "La limite touche « la vie en société », et elle est « subie dans son environnement ».",
+       "La cause est « une altération substantielle, durable ou définitive d’une ou plusieurs fonctions »."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "C’est un texte de loi. Il fixe un droit, pas une mesure scientifique.",
+       "Les mots « substantielle » et « durable » demandent une appréciation au cas par cas."
+      ]
+     },
+     "sources": [
+      "cnsa_guide",
+      "puiseux2023"
+     ]
+    },
+    {
+     "titre": "En 2005, la loi nomme le handicap psychique",
+     "texte": [
+      "La loi de 1975 visait surtout 3 handicaps.",
+      "Il s’agissait des handicaps physiques, mentaux et sensoriels.",
+      "Le mot « mental » désignait surtout la déficience intellectuelle.",
+      "La loi de 2005 ajoute le mot « psychique »."
+     ],
+     "schema": {
+      "type": "frise",
+      "titre": "4 repères",
+      "items": [
+       {
+        "date": "1975",
+        "texte": "Loi d’orientation sur le handicap"
+       },
+       {
+        "date": "1980",
+        "texte": "Classification des handicaps de l’OMS"
+       },
+       {
+        "date": "2001",
+        "texte": "Classification du fonctionnement"
+       },
+       {
+        "date": "2005",
+        "texte": "Le mot « psychique » entre"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Une reconnaissance sans définition précise",
+      "texte": [
+       "La loi d’orientation du 30 juin 1975 porte le numéro 75-534.",
+       "Un document ministériel précise que la loi de 2005 ne définit pas le handicap psychique.",
+       "Ce handicap désigne les conséquences de troubles psychiques sévères et persistants, comme la schizophrénie ou le trouble bipolaire."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "canneva2017",
+      "loi1975",
+      "strategie",
+      "handicapgouv",
+      "ravaud2009"
+     ]
+    },
+    {
+     "titre": "Psychique, intellectuel et cognitif sont 3 mots différents",
+     "texte": [
+      "Le handicap psychique vient de troubles psychiques sévères et durables.",
+      "La déficience intellectuelle est un trouble du neurodéveloppement.",
+      "Le mot « cognitif » concerne par exemple la mémoire."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Ne pas confondre",
+      "colonnes": [
+       {
+        "titre": "Handicap psychique",
+        "items": [
+         "Troubles psychiques sévères",
+         "Intelligence en général préservée",
+         "Besoins qui varient"
+        ]
+       },
+       {
+        "titre": "Neurodéveloppement",
+        "items": [
+         "Déficience intellectuelle",
+         "Autisme",
+         "Trouble de l’attention"
+        ]
+       },
+       {
+        "titre": "Cognitif",
+        "items": [
+         "Mémoire",
+         "Vitesse de traitement",
+         "Autres capacités mentales"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "L’autisme et les troubles cognitifs",
+      "texte": [
+       "Le manuel DSM-5 classe l’autisme, la déficience intellectuelle et le TDAH parmi les troubles du neurodéveloppement.",
+       "Les catégories se chevauchent souvent. Une personne peut avoir plusieurs troubles.",
+       "En moyenne, la mémoire et la vitesse de traitement sont touchées dans la schizophrénie."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Une méta-analyse de 100 études trouve des scores cognitifs plus bas dans la schizophrénie.",
+       "C’est une moyenne de groupe. Elle ne dit rien d’une personne en particulier.",
+       "La formule « intelligence préservée » ne veut donc pas dire « aucune difficulté cognitive »."
+      ]
+     },
+     "sources": [
+      "handicapgouv",
+      "morris2020",
+      "schaefer2013"
+     ]
+    },
+    {
+     "titre": "Les besoins d’aide changent avec le temps",
+     "texte": [
+      "Les signes d’un trouble psychique peuvent varier.",
+      "Une bonne période ne dit pas tout.",
+      "L’aide doit donc être ajustée régulièrement."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Diagnostic et évaluation",
+      "colonnes": [
+       {
+        "titre": "Le diagnostic dit",
+        "items": [
+         "Le nom du trouble",
+         "Posé par un médecin"
+        ]
+       },
+       {
+        "titre": "L’évaluation regarde",
+        "items": [
+         "Le moment du trouble",
+         "Les effets des traitements",
+         "La vie dans l’environnement"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Pourquoi le diagnostic ne suffit pas",
+      "texte": [
+       "Selon le guide des MDPH, le handicap varie avec le stade du trouble et les traitements.",
+       "Il varie aussi avec l’interaction entre la personne et son environnement.",
+       "2 personnes avec le même diagnostic peuvent donc avoir des besoins très différents."
+      ]
+     },
+     "critique": {
+      "force": 1,
+      "texte": [
+       "Ce repère vient d’un guide officiel publié en 2013.",
+       "Il est ancien. Les règles précises ont pu changer depuis."
+      ]
+     },
+     "sources": [
+      "cnsa_guide",
+      "handicapgouv"
+     ]
+    },
+    {
+     "titre": "La peur du jugement freine les demandes d’aide",
+     "texte": [
+      "La stigmatisation est un jugement négatif sur une personne.",
+      "La santé mentale reste souvent mal perçue.",
+      "Certaines personnes tardent alors à demander de l’aide."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Un enchaînement fréquent",
+      "items": [
+       {
+        "titre": "Idées reçues",
+        "texte": "Une image négative des troubles"
+       },
+       {
+        "titre": "Peur",
+        "texte": "Crainte du jugement des autres"
+       },
+       {
+        "titre": "Silence",
+        "texte": "Trouble caché aux proches"
+       },
+       {
+        "titre": "Retard",
+        "texte": "Aide demandée plus tard"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que mesurent les études",
+      "texte": [
+       "Une revue de 144 études relie la stigmatisation à un moindre recours à l’aide.",
+       "La peur de révéler son trouble est le frein de stigmatisation le plus cité.",
+       "Le déni du trouble peut aussi retarder une demande.",
+       "En cas d’idées de suicide, appelez le 3114. C’est gratuit, jour et nuit."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "L’effet mesuré est faible à modéré. La stigmatisation n’est pas le seul frein.",
+       "La revue porte sur les demandes de soins, avec des études jusqu’en 2011.",
+       "Elle ne mesure pas directement les demandes de droits en France."
+      ]
+     },
+     "sources": [
+      "clement2015",
+      "handicapgouv",
+      "strategie",
+      "numeros"
+     ]
+    }
+   ],
+   "messages": [
+    "Le handicap naît de la rencontre entre une personne et son environnement.",
+    "Depuis 2005, la loi nomme le handicap psychique.",
+    "Les besoins varient : le diagnostic seul ne suffit pas."
+   ],
+   "quiz": [
+    {
+     "question": "Que regarde la CIF en plus de la santé ?",
+     "choix": [
+      "L’environnement de la personne",
+      "Le revenu de la famille",
+      "Le niveau d’études"
+     ],
+     "bonne": 0,
+     "explication": "La CIF tient compte de l’environnement de la personne.",
+     "sources": [
+      "oms_cif"
+     ]
+    },
+    {
+     "question": "Que dit la définition de 2005 ?",
+     "choix": [
+      "Le handicap est toujours définitif",
+      "Le handicap dépend seulement du diagnostic",
+      "Le handicap limite la vie en société"
+     ],
+     "bonne": 2,
+     "explication": "La loi parle d’une limite dans la vie en société.",
+     "sources": [
+      "cnsa_guide",
+      "puiseux2023"
+     ]
+    },
+    {
+     "question": "Quel trouble relève du neurodéveloppement ?",
+     "choix": [
+      "Le trouble bipolaire",
+      "L’autisme",
+      "La dépression"
+     ],
+     "bonne": 1,
+     "explication": "L’autisme est classé parmi les troubles du neurodéveloppement.",
+     "sources": [
+      "morris2020"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mdph",
+   "titre": "Demander ses droits à la MDPH",
+   "piece": "calendrier",
+   "objectifs": [
+    "Préparer les pièces d’un dossier MDPH.",
+    "Différencier AAH, PCH, RQTH et CMI.",
+    "Choisir le recours adapté après un refus."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Le salaire du conjoint réduit toujours l’AAH.",
+     "reponse": false,
+     "explication": "Depuis octobre 2023, le calcul se fait sur vos seules ressources. Exception : vous touchiez déjà l’AAH avant. L’ancien calcul peut alors rester, s’il vous avantage.",
+     "sources": [
+      "sp_aah"
+     ]
+    },
+    {
+     "affirmation": "La PCH peut aider pour des troubles psychiques.",
+     "reponse": true,
+     "explication": "Depuis 2023, elle comprend un soutien à l’autonomie.",
+     "sources": [
+      "mph_pch"
+     ]
+    },
+    {
+     "affirmation": "Sans réponse après 4 mois, la demande est acceptée.",
+     "reponse": false,
+     "explication": "Au contraire, ce silence vaut un refus.",
+     "sources": [
+      "sp_aah"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "Mme L. a 46 ans.",
+     "Elle vit avec un trouble bipolaire.",
+     "Elle a perdu son emploi.",
+     "Faire les courses lui devient très difficile."
+    ],
+    "question": "Quelles demandes peut-elle préparer ?",
+    "suite": [
+     "Son certificat médical date de 18 mois.",
+     "Son compagnon gagne un bon salaire."
+    ],
+    "issue": [
+     "Le salaire du compagnon ne bloque pas l’AAH.",
+     "Il faut un certificat de moins de 12 mois.",
+     "Le dossier peut demander AAH, PCH et RQTH."
+    ],
+    "incertain": [
+     "Le taux et les effets sur l’emploi restent à évaluer.",
+     "La PCH dépend de conditions précises."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "La MDPH reçoit les demandes de droits",
+     "texte": [
+      "MDPH veut dire maison départementale des personnes handicapées.",
+      "Une équipe évalue vos besoins.",
+      "Puis une commission décide : la CDAPH.",
+      "CDAPH veut dire commission des droits et de l’autonomie."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Le trajet d’une demande",
+      "items": [
+       {
+        "titre": "Dossier",
+        "texte": "Déposé à la MDPH du domicile"
+       },
+       {
+        "titre": "Évaluation",
+        "texte": "Par une équipe de plusieurs métiers"
+       },
+       {
+        "titre": "Décision",
+        "texte": "Par la CDAPH"
+       },
+       {
+        "titre": "Recours",
+        "texte": "Possible après un refus"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Des droits pas toujours demandés",
+      "texte": [
+       "Le non-recours désigne un droit ouvert qui reste non utilisé.",
+       "Une recherche menée en Île-de-France décrit 3 formes : droit non demandé, non connu ou non reçu.",
+       "Le Défenseur des droits signale aussi un manque d’information et d’accompagnement."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "Le nombre de personnes concernées reste mal connu.",
+       "La recherche francilienne date de 2017 et porte sur une seule région.",
+       "Le Défenseur des droits rapporte des situations observées, sans taux général."
+      ]
+     },
+     "sources": [
+      "mph_dossier",
+      "sp_aah",
+      "weber2017",
+      "ddd2025"
+     ]
+    },
+    {
+     "titre": "Le certificat médical date de moins de 12 mois",
+     "texte": [
+      "Le dossier utilise un formulaire officiel.",
+      "Un médecin remplit le certificat médical.",
+      "La partie « vie quotidienne » décrit vos difficultés et vos souhaits.",
+      "Elle est facultative, mais très utile."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les pièces à préparer",
+      "entetes": [
+       "Pièce",
+       "À savoir"
+      ],
+      "lignes": [
+       [
+        "Formulaire Cerfa 15692",
+        "Vos demandes et votre situation"
+       ],
+       [
+        "Certificat Cerfa 15695",
+        "Moins de 12 mois"
+       ],
+       [
+        "Vie quotidienne",
+        "Facultative, ancien projet de vie"
+       ],
+       [
+        "Justificatifs",
+        "Demandés avec le formulaire"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Décrire les bons et les mauvais moments",
+      "texte": [
+       "Le projet de vie s’appelle désormais la partie « vie quotidienne ».",
+       "Vous pouvez l’écrire sur papier libre. La MDPH peut aider à la rédiger.",
+       "Des exemples datés montrent comment les difficultés varient.",
+       "Pendant l’évaluation, une personne de votre choix peut vous assister."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "mph_dossier",
+      "sp_aah",
+      "mph_rqth"
+     ]
+    },
+    {
+     "titre": "L’AAH dépend d’un taux d’incapacité",
+     "texte": [
+      "AAH veut dire allocation aux adultes handicapés.",
+      "Il faut en général avoir 20 ans.",
+      "La demande est possible à 16 ans dans certains cas.",
+      "La CDAPH reconnaît un taux d’incapacité."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "2 portes d’entrée",
+      "colonnes": [
+       {
+        "titre": "Taux de 80 ou plus",
+        "items": [
+         "Pas d’autre condition d’emploi",
+         "Accord de 1 à 10 ans",
+         "Parfois sans limite"
+        ]
+       },
+       {
+        "titre": "Taux de 50 à 79",
+        "items": [
+         "Accès à l’emploi très limité",
+         "Limite d’au moins 1 an",
+         "Accord de 1 à 2 ans, parfois 5"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "La restriction d’accès à l’emploi",
+      "texte": [
+       "Entre 50 et 79 %, il faut une restriction substantielle et durable d’accès à l’emploi.",
+       "Substantielle : des difficultés importantes, que des aménagements ne compensent pas.",
+       "Durable : au moins 1 an à partir du dépôt de la demande.",
+       "L’accord dure 1 à 2 ans, ou jusqu’à 5 ans si le handicap ne peut pas évoluer."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Ces conditions sont des règles en vigueur.",
+       "Leur application demande un jugement. 2 équipes peuvent apprécier une situation différemment.",
+       "Le Défenseur des droits signale des refus d’AAH souvent non motivés."
+      ]
+     },
+     "sources": [
+      "sp_aah",
+      "ddd2025"
+     ]
+    },
+    {
+     "titre": "L’AAH est au plus de 1 041,59 € par mois",
+     "texte": [
+      "Ce montant maximum vaut depuis le 1er avril 2026.",
+      "Il est en vigueur en décembre 2026.",
+      "Vos ressources peuvent réduire la somme versée.",
+      "Les revenus du conjoint ne comptent plus en règle générale."
+     ],
+     "schema": {
+      "type": "frise",
+      "titre": "2 changements récents",
+      "items": [
+       {
+        "date": "Octobre 2023",
+        "texte": "Calcul sur vos seules ressources"
+       },
+       {
+        "date": "Avril 2026",
+        "texte": "Maximum porté à 1 041,59 €"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Montant et couple",
+      "texte": [
+       "Le montant vient du décret n° 2026-229 du 30 mars 2026. Mayotte a des règles différentes.",
+       "Depuis le 1er octobre 2023, le calcul ne prend plus les ressources du partenaire. C’est la déconjugalisation.",
+       "Vous touchiez déjà l’AAH avant cette date ? La Caf ou la MSA garde l’ancien calcul s’il vous avantage. Quand il ne vous avantage plus, le nouveau calcul devient définitif."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "decret_aah",
+      "sp_aah",
+      "deconj"
+     ]
+    },
+    {
+     "titre": "La PCH finance une aide pour l’autonomie",
+     "texte": [
+      "PCH veut dire prestation de compensation du handicap.",
+      "Depuis 2023, elle aide mieux en cas de troubles psychiques.",
+      "Le soutien à l’autonomie va jusqu’à 3 heures par jour.",
+      "Le département paie après la décision de la CDAPH."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Le soutien à l’autonomie",
+      "centre": "Une personne pour vous accompagner",
+      "autour": [
+       "Gérer son comportement",
+       "Planifier ses activités",
+       "Faire plusieurs tâches",
+       "Se déplacer accompagné"
+      ]
+     },
+     "detail": {
+      "titre": "Conditions de ce soutien",
+      "texte": [
+       "Il faut avoir droit à l’aide humaine de la PCH.",
+       "Ce temps s’ajoute aux autres besoins pour ouvrir ce droit. Le seuil est de 45 minutes par jour.",
+       "Le besoin doit être durable ou fréquent, avec un accompagnement régulier.",
+       "Les heures sont comptées sur 12 mois. Certains jours peuvent en utiliser plus.",
+       "La personne aidante accompagne. Elle ne fait pas les choses à votre place."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Le droit est fixé par un décret de 2022.",
+       "Son application réelle est discutée.",
+       "En 2025, des associations signalaient au Défenseur des droits que des MDPH ne l’appliquaient pas."
+      ]
+     },
+     "sources": [
+      "mph_pch",
+      "decret_pch",
+      "ddd2025"
+     ]
+    },
+    {
+     "titre": "La RQTH et la CMI ouvrent d’autres droits",
+     "texte": [
+      "La RQTH reconnaît votre handicap pour le travail.",
+      "RQTH veut dire reconnaissance de la qualité de travailleur handicapé.",
+      "La CMI est la carte mobilité inclusion.",
+      "Elle aide dans les déplacements et les files d’attente."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les droits à ne pas confondre",
+      "entetes": [
+       "Droit",
+       "Sert à",
+       "Repère"
+      ],
+      "lignes": [
+       [
+        "RQTH",
+        "Travail et formation",
+        "De 1 à 10 ans ou sans limite"
+       ],
+       [
+        "CMI invalidité",
+        "Priorité et avantages",
+        "Taux de 80 ou plus, ou invalidité 3e catégorie"
+       ],
+       [
+        "CMI priorité",
+        "Places et files",
+        "Station debout pénible"
+       ],
+       [
+        "CMI stationnement",
+        "Se garer",
+        "Marche limitée ou accompagnant"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Détails utiles",
+      "texte": [
+       "La RQTH ne donne pas d’argent. Elle permet des aménagements du poste et des horaires.",
+       "Elle se renouvelle sur demande, 4 mois avant sa fin.",
+       "Demander l’AAH lance automatiquement une demande de RQTH.",
+       "Le président du département délivre la CMI."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "mph_rqth",
+      "sp_cmi",
+      "sp_aah"
+     ]
+    },
+    {
+     "titre": "Un refus d’AAH se conteste en 2 mois",
+     "texte": [
+      "Le recours commence à la MDPH.",
+      "Il s’appelle le recours administratif préalable obligatoire.",
+      "Ensuite, le tribunal judiciaire peut être saisi."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Contester un refus d’AAH",
+      "items": [
+       {
+        "titre": "Décision",
+        "texte": "Refus écrit, ou silence de 4 mois"
+       },
+       {
+        "titre": "Recours à la MDPH",
+        "texte": "Dans les 2 mois"
+       },
+       {
+        "titre": "Réponse",
+        "texte": "Silence de 2 mois : refus"
+       },
+       {
+        "titre": "Tribunal judiciaire",
+        "texte": "Dans les 2 mois suivants"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Autres décisions",
+      "texte": [
+       "Le silence de la CDAPH pendant 4 mois vaut un rejet.",
+       "Pour la CMI, le premier recours va au président du département. Ensuite, le tribunal judiciaire juge les cartes invalidité et priorité. Le tribunal administratif juge la carte stationnement.",
+       "Pour la RQTH, c’est le tribunal administratif. Pour un autre droit, demandez à la MDPH."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "sp_aah",
+      "sp_cmi",
+      "mph_dossier",
+      "sp_rqth"
+     ]
+    }
+   ],
+   "messages": [
+    "La vie quotidienne compte, pas seulement le diagnostic.",
+    "AAH, PCH, RQTH et CMI répondent à des besoins différents.",
+    "Après un refus, les délais de recours sont courts."
+   ],
+   "quiz": [
+    {
+     "question": "Quel est le montant maximum de l’AAH depuis avril 2026 ?",
+     "choix": [
+      "860 €",
+      "1 041,59 €",
+      "1 400 €"
+     ],
+     "bonne": 1,
+     "explication": "Le décret du 30 mars 2026 fixe 1 041,59 € par mois.",
+     "sources": [
+      "decret_aah"
+     ]
+    },
+    {
+     "question": "Quel âge maximum doit avoir le certificat médical ?",
+     "choix": [
+      "12 mois",
+      "3 ans",
+      "5 ans"
+     ],
+     "bonne": 0,
+     "explication": "Le certificat doit avoir moins de 12 mois.",
+     "sources": [
+      "mph_dossier"
+     ]
+    },
+    {
+     "question": "Que faire d’abord après un refus d’AAH ?",
+     "choix": [
+      "Saisir directement le tribunal",
+      "Attendre 1 an",
+      "Faire un recours auprès de la MDPH"
+     ],
+     "bonne": 2,
+     "explication": "Le recours à la MDPH est obligatoire avant le tribunal.",
+     "sources": [
+      "sp_aah"
+     ]
+    }
+   ],
+   "droit": true
+  },
+  {
+   "id": "vivre",
+   "titre": "Habiter, être accompagné, travailler",
+   "piece": "rouages",
+   "objectifs": [
+    "Choisir un accompagnement selon les besoins.",
+    "Décrire les résultats du Logement d’abord en France.",
+    "Comparer les 3 voies vers le travail."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Un GEM demande une décision de la CDAPH.",
+     "reponse": false,
+     "explication": "L’adhésion à un GEM se fait sans cette décision.",
+     "sources": [
+      "cnsa_gem"
+     ]
+    },
+    {
+     "affirmation": "Le SAMSAH ajoute des soins à l’accompagnement social.",
+     "reponse": true,
+     "explication": "C’est sa différence avec le SAVS.",
+     "sources": [
+      "mph_samsah"
+     ]
+    },
+    {
+     "affirmation": "Le Logement d’abord fait disparaître les symptômes.",
+     "reponse": false,
+     "explication": "L’essai français ne montre pas de différence sur les symptômes déclarés.",
+     "sources": [
+      "loubiere2022"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "M. R. a 29 ans.",
+     "Il vit avec une schizophrénie.",
+     "Il dort chez des amis, sans logement stable.",
+     "Il veut travailler."
+    ],
+    "question": "Quelles pistes pouvez-vous explorer avec lui ?",
+    "suite": [
+     "Il souhaite chercher un emploi dès maintenant.",
+     "Un proche pense qu’il faut d’abord la fin des symptômes."
+    ],
+    "issue": [
+     "La fin des symptômes n’est pas exigée pour chercher un emploi.",
+     "Le soutien individuel à l’emploi accueille toute personne volontaire.",
+     "Une équipe logement et soins peut être discutée."
+    ],
+    "incertain": [
+     "L’offre près de chez lui reste à vérifier.",
+     "Le résultat dépend aussi de la qualité de l’accompagnement."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "SAVS et SAMSAH accompagnent à domicile",
+     "texte": [
+      "SAVS veut dire service d’accompagnement à la vie sociale.",
+      "SAMSAH veut dire service d’accompagnement médico-social.",
+      "Le SAMSAH apporte en plus des soins réguliers.",
+      "Les 2 demandent une décision de la CDAPH."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "2 services proches",
+      "colonnes": [
+       {
+        "titre": "SAVS",
+        "items": [
+         "Vie sociale",
+         "Logement et démarches",
+         "Budget et loisirs"
+        ]
+       },
+       {
+        "titre": "SAMSAH",
+        "items": [
+         "Le même accompagnement social",
+         "Des soins réguliers",
+         "Un médecin dans l’équipe"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Qui peut avoir un SAVS ou un SAMSAH",
+      "texte": [
+       "La MDPH étudie l’âge, le handicap et les besoins.",
+       "Un taux de 80 % est une condition possible pour l’aide qui paie le service.",
+       "Sinon, il faut ne pas pouvoir travailler à cause du handicap.",
+       "Les règles précises dépendent aussi du département.",
+       "En cas de doute, faites la demande. La MDPH vous répond."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "mph_samsah",
+      "strategie",
+      "mph_savs",
+      "manche"
+     ]
+    },
+    {
+     "titre": "Les GEM sont des lieux d’entraide entre pairs",
+     "texte": [
+      "GEM veut dire groupe d’entraide mutuelle.",
+      "C’est une association animée par ses adhérents.",
+      "Un GEM ne donne pas de soins.",
+      "En 2023, 691 GEM sont recensés."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Le public des GEM en 2023",
+      "n": 56,
+      "legende": "Sur 100 GEM, 56 s’adressent aux personnes avec des troubles psychiques.",
+      "reste": "Les autres visent l’autisme, un traumatisme crânien ou un public mixte."
+     },
+     "detail": {
+      "titre": "Les Clubhouses et l’entraide entre pairs",
+      "texte": [
+       "Le Clubhouse est un autre modèle de réhabilitation psychosociale, tourné aussi vers l’emploi.",
+       "Une revue de 52 études le juge prometteur pour l’emploi, les hospitalisations et la qualité de vie.",
+       "Ses auteurs demandent des études plus solides."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "Les preuves sur l’entraide entre pairs sont partagées.",
+       "Une méta-analyse de 2014 juge les preuves faibles et les essais biaisés.",
+       "Une méta-analyse de 2024 trouve de petits effets sur le rétablissement et le pouvoir d’agir.",
+       "Ces études ne portent pas directement sur les GEM français."
+      ]
+     },
+     "sources": [
+      "cnsa_gem",
+      "mckay2018",
+      "lloydevans2014",
+      "jambawo2024"
+     ]
+    },
+    {
+     "titre": "Plusieurs logements offrent une présence différente",
+     "texte": [
+      "Vous pouvez vivre chez vous avec un accompagnement.",
+      "L’habitat inclusif est entre le logement seul et l’établissement.",
+      "La résidence accueil est une forme de pension de famille.",
+      "Les foyers et les maisons d’accueil hébergent aussi des adultes."
+     ],
+     "schema": {
+      "type": "niveaux",
+      "titre": "Du plus autonome au plus entouré",
+      "items": [
+       {
+        "titre": "Logement ordinaire",
+        "texte": "Avec un service d’accompagnement"
+       },
+       {
+        "titre": "Habitat inclusif",
+        "texte": "Une forme d’habitat souple"
+       },
+       {
+        "titre": "Résidence accueil",
+        "texte": "Pension de famille, suivi de soins"
+       },
+       {
+        "titre": "Établissement",
+        "texte": "Foyer de vie, FAM ou MAS"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les noms à connaître",
+      "texte": [
+       "FAM veut dire foyer d’accueil médicalisé. Son nom actuel est EAM, établissement d’accueil médicalisé. MAS veut dire maison d’accueil spécialisée.",
+       "L’entrée en établissement demande souvent une orientation de la MDPH.",
+       "Les conditions précises changent selon le lieu. La MDPH peut les expliquer."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "strategie",
+      "residence_accueil",
+      "mas",
+      "fam",
+      "foyer_vie"
+     ]
+    },
+    {
+     "titre": "Le Logement d’abord a réduit les journées d’hôpital",
+     "texte": [
+      "Des personnes sans abri reçoivent tout de suite un logement.",
+      "Une équipe de santé et de social les suit.",
+      "Le programme français s’appelle « Un chez-soi d’abord ».",
+      "Il a été testé dans 4 villes."
+     ],
+     "schema": {
+      "type": "pour100",
+      "titre": "Journées d’hôpital sur 2 ans",
+      "n": 38,
+      "legende": "Sur 100 journées d’hôpital, environ 38 de moins qu’avec l’aide habituelle.",
+      "reste": "Environ 62 journées restent."
+     },
+     "detail": {
+      "titre": "L’essai français",
+      "texte": [
+       "703 personnes sans domicile stable, avec schizophrénie ou trouble bipolaire, ont été tirées au sort.",
+       "Le logement était plus stable et les journées d’hôpital moins nombreuses.",
+       "Le nombre d’hospitalisations et de passages aux urgences ne changeait pas clairement.",
+       "À 4 ans, la consommation d’alcool était plus élevée dans le groupe logé."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "C’est un grand essai randomisé mené en France, mais sans aveugle.",
+       "Les revues internationales confirment surtout le gain de stabilité du logement.",
+       "Elles ne montrent pas d’effet net sur les symptômes. Une revue juge tous ses essais à risque de biais.",
+       "Ces résultats concernent des personnes sans abri avec de grands besoins."
+      ]
+     },
+     "sources": [
+      "tinland2020",
+      "loubiere2022",
+      "aubry2020",
+      "baxter2019"
+     ]
+    },
+    {
+     "titre": "Le soutien individuel aide à trouver un emploi",
+     "texte": [
+      "Cette méthode s’appelle en anglais « Individual Placement and Support ».",
+      "La recherche d’un emploi ordinaire commence vite.",
+      "Un conseiller reste présent après l’embauche.",
+      "Toute personne volontaire peut y entrer."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "2 façons d’aider",
+      "colonnes": [
+       {
+        "titre": "Préparer puis placer",
+        "items": [
+         "Longue préparation d’abord",
+         "Emploi ordinaire ensuite"
+        ]
+       },
+       {
+        "titre": "Soutien individuel",
+        "items": [
+         "Recherche rapide",
+         "Emploi ordinaire direct",
+         "Suivi qui dure"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que montrent les méta-analyses",
+      "texte": [
+       "Une revue Cochrane de 48 essais place le soutien à l’emploi devant la préparation préalable.",
+       "Une méta-analyse de 2019 trouve 1,6 fois plus de personnes avec un emploi ordinaire.",
+       "Les effets sur les symptômes et le fonctionnement ne sont pas démontrés."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Plusieurs méta-analyses concordent sur l’accès à l’emploi.",
+       "La revue Cochrane juge les preuves modérées à faibles.",
+       "L’effet est plus faible en Europe et là où les allocations sont plus protectrices.",
+       "Les essais viennent surtout d’autres pays : le résultat en France reste à confirmer."
+      ]
+     },
+     "sources": [
+      "suijkerbuijk2017",
+      "frederick2019",
+      "dewinter2022",
+      "metcalfe2018",
+      "mueser2014"
+     ]
+    },
+    {
+     "titre": "En France, 3 voies mènent au travail",
+     "texte": [
+      "Le milieu ordinaire désigne les employeurs classiques.",
+      "L’emploi accompagné soutient la personne et l’employeur.",
+      "ESAT veut dire établissement et service d’accompagnement par le travail.",
+      "L’ESAT combine travail et soutien médico-social."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les 3 voies",
+      "entetes": [
+       "Voie",
+       "Principe"
+      ],
+      "lignes": [
+       [
+        "Milieu ordinaire",
+        "Contrat de travail et aménagements"
+       ],
+       [
+        "Emploi accompagné",
+        "Soutien durable au poste"
+       ],
+       [
+        "ESAT",
+        "Travail adapté et soutenu"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Obligation d’emploi et situation réelle",
+      "texte": [
+       "Les employeurs d’au moins 20 salariés doivent employer 6 % de travailleurs handicapés.",
+       "Parmi les 15 à 64 ans reconnus handicapés, 39 % sont en emploi, contre 68 % en population générale.",
+       "Ce chiffre concerne tous les handicaps, pas seulement le handicap psychique.",
+       "L’emploi accompagné a été créé par une loi de 2016."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "mph_rqth",
+      "strategie",
+      "mph_esat",
+      "an_rapport",
+      "loi2016",
+      "sp_esat"
+     ]
+    },
+    {
+     "titre": "En ESAT, des droits nouveaux datent de 2024",
+     "texte": [
+      "La personne en ESAT n’a pas le statut de salarié.",
+      "Depuis janvier 2024, elle a le droit de grève.",
+      "Elle peut aussi adhérer à un syndicat.",
+      "Depuis juillet 2024, une mutuelle collective est obligatoire."
+     ],
+     "schema": {
+      "type": "frise",
+      "titre": "Les droits apportés par la loi",
+      "items": [
+       {
+        "date": "Déc. 2023",
+        "texte": "Loi pour le plein emploi"
+       },
+       {
+        "date": "Janv. 2024",
+        "texte": "Grève, syndicat, droit de retrait"
+       },
+       {
+        "date": "Juill. 2024",
+        "texte": "Transport et mutuelle"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Un statut rapproché du salariat",
+      "texte": [
+       "La relation repose sur un contrat d’accompagnement par le travail.",
+       "Les droits se rapprochent de ceux des salariés, sans être identiques.",
+       "Des titres-restaurant et des chèques-vacances sont possibles sous conditions."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "mph_esat",
+      "sp_esat"
+     ]
+    }
+   ],
+   "messages": [
+    "L’accompagnement se choisit selon les besoins de la personne.",
+    "Un logement stable avec une équipe est possible après la rue.",
+    "Un soutien individuel aide à obtenir un emploi ordinaire."
+   ],
+   "quiz": [
+    {
+     "question": "Qui anime un GEM ?",
+     "choix": [
+      "Ses adhérents, en association",
+      "La CDAPH",
+      "Un hôpital"
+     ],
+     "bonne": 0,
+     "explication": "Un GEM est une association animée par ses adhérents.",
+     "sources": [
+      "cnsa_gem"
+     ]
+    },
+    {
+     "question": "Qu’a montré l’essai « Un chez-soi d’abord » ?",
+     "choix": [
+      "La fin des symptômes",
+      "La fin des hospitalisations",
+      "Moins de journées à l’hôpital"
+     ],
+     "bonne": 2,
+     "explication": "Les journées d’hôpital ont diminué, sans disparaître.",
+     "sources": [
+      "tinland2020"
+     ]
+    },
+    {
+     "question": "Quel principe définit le soutien individuel à l’emploi ?",
+     "choix": [
+      "Attendre la fin des symptômes",
+      "Chercher vite un emploi, puis soutenir",
+      "Travailler d’abord en atelier protégé"
+     ],
+     "bonne": 1,
+     "explication": "La recherche commence vite et le soutien continue.",
+     "sources": [
+      "mueser2014",
+      "suijkerbuijk2017"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proteger",
+   "titre": "Être protégé en gardant ses droits",
+   "piece": "cadenas",
+   "objectifs": [
+    "Appliquer les principes de nécessité, subsidiarité et proportionnalité.",
+    "Classer les mesures de la plus légère à la plus forte.",
+    "Citer des droits gardés sous curatelle ou tutelle."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Une personne en tutelle peut voter.",
+     "reponse": true,
+     "explication": "Elle vote elle-même.",
+     "sources": [
+      "sp_tutelle"
+     ]
+    },
+    {
+     "affirmation": "En curatelle, se marier demande l’accord du juge.",
+     "reponse": false,
+     "explication": "Il faut informer le curateur avant, sans autorisation.",
+     "sources": [
+      "sp_curatelle"
+     ]
+    },
+    {
+     "affirmation": "La MAJ repose sur un contrat librement signé.",
+     "reponse": false,
+     "explication": "Un juge peut l’imposer. Le contrat concerne la MASP.",
+     "sources": [
+      "sp_masp"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "Mme T. a 52 ans.",
+     "Elle vit avec un trouble bipolaire.",
+     "Pendant une crise, elle a fait de grosses dépenses.",
+     "Sa fille demande une tutelle."
+    ],
+    "question": "Quelles questions se posent avant une tutelle ?",
+    "suite": [
+     "Aujourd’hui, Mme T. va bien et suit ses comptes.",
+     "Sa fille pense que le diagnostic suffit."
+    ],
+    "issue": [
+     "Le diagnostic ne suffit pas pour une tutelle.",
+     "Une solution moins contraignante doit d’abord être cherchée.",
+     "Mme T. peut préparer un mandat de protection future."
+    ],
+    "incertain": [
+     "Le risque d’une nouvelle crise reste inconnu.",
+     "Seul le juge décide, avec un certificat médical."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "Une protection doit être nécessaire et proportionnée",
+     "texte": [
+      "Une mesure de protection suppose une altération médicalement constatée.",
+      "Elle vient seulement si une solution plus simple ne suffit pas.",
+      "Elle est adaptée à la situation de la personne."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "3 principes",
+      "items": [
+       {
+        "titre": "Nécessité",
+        "texte": "Un besoin réel et constaté"
+       },
+       {
+        "titre": "Subsidiarité",
+        "texte": "Aucune solution plus légère"
+       },
+       {
+        "titre": "Proportion",
+        "texte": "Une mesure sur mesure"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que dit le Code civil",
+      "texte": [
+       "L’article 425 vise une altération qui empêche de pourvoir seul à ses intérêts.",
+       "L’article 428 pose la nécessité, la subsidiarité et la proportionnalité.",
+       "L’article 415 rappelle le respect des libertés et de la dignité.",
+       "La mesure peut protéger la personne, ses biens, ou les deux."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Ces principes sont écrits dans la loi.",
+       "Leur application dépend de chaque dossier et de chaque juge."
+      ]
+     },
+     "sources": [
+      "has2022",
+      "civil425"
+     ]
+    },
+    {
+     "titre": "Des solutions plus légères existent",
+     "texte": [
+      "Une procuration bancaire peut parfois aider.",
+      "Le mandat de protection future désigne à l’avance une personne.",
+      "L’habilitation familiale permet à un proche d’agir.",
+      "Elle demande un jugement et une entente familiale."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Selon le moment",
+      "colonnes": [
+       {
+        "titre": "Avant les difficultés",
+        "items": [
+         "Mandat de protection future",
+         "Choix de la personne"
+        ]
+       },
+       {
+        "titre": "Avec un proche",
+        "items": [
+         "Procuration",
+         "Habilitation familiale"
+        ]
+       },
+       {
+        "titre": "Aide sociale",
+        "items": [
+         "MASP",
+         "Puis parfois MAJ"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Mandat et habilitation",
+      "texte": [
+       "Le mandat peut être signé chez un notaire ou sous signature privée.",
+       "Il prend effet quand la personne ne peut plus gérer ses intérêts. Il ne retire pas de droits.",
+       "L’habilitation familiale vient du juge. Elle peut être spéciale ou générale.",
+       "Le proche habilité peut être un parent, un grand-parent, un enfant ou un petit-enfant. Aussi un frère, une sœur, le conjoint, le partenaire de Pacs ou le concubin."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "justice_mpf",
+      "raoul2022",
+      "sp_masp",
+      "has2022",
+      "sp_habilitation"
+     ]
+    },
+    {
+     "titre": "La MASP et la MAJ aident à gérer les prestations",
+     "texte": [
+      "MASP veut dire mesure d’accompagnement social personnalisé.",
+      "C’est un contrat avec le département.",
+      "MAJ veut dire mesure d’accompagnement judiciaire.",
+      "Un juge la décide, seulement après l’échec d’une MASP."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "De l’accord à la décision du juge",
+      "items": [
+       {
+        "titre": "MASP",
+        "texte": "Contrat de 6 mois à 2 ans"
+       },
+       {
+        "titre": "Renouvellement",
+        "texte": "4 ans au maximum"
+       },
+       {
+        "titre": "MAJ",
+        "texte": "Décidée par le juge"
+       },
+       {
+        "titre": "Limite",
+        "texte": "MAJ de 4 ans au maximum"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Différences entre les 2 mesures",
+      "texte": [
+       "La MASP demande l’accord de la personne.",
+       "La MAJ est imposée. Seul le procureur peut saisir le juge.",
+       "Un mandataire reçoit alors certaines prestations et les gère.",
+       "La personne continue à faire les actes de la vie courante."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "sp_masp",
+      "has2022"
+     ]
+    },
+    {
+     "titre": "La protection judiciaire va de légère à forte",
+     "texte": [
+      "La sauvegarde de justice est temporaire.",
+      "La curatelle apporte une assistance pour les actes importants.",
+      "La tutelle permet au tuteur d’agir à votre place."
+     ],
+     "schema": {
+      "type": "niveaux",
+      "titre": "Du plus léger au plus fort",
+      "items": [
+       {
+        "titre": "Sauvegarde de justice",
+        "texte": "Protection courte"
+       },
+       {
+        "titre": "Curatelle simple",
+        "texte": "Vous agissez, le curateur assiste"
+       },
+       {
+        "titre": "Curatelle renforcée",
+        "texte": "Le curateur gère aussi le compte"
+       },
+       {
+        "titre": "Tutelle",
+        "texte": "Le tuteur vous représente"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que change chaque mesure",
+      "texte": [
+       "Sous sauvegarde, vous gardez vos actes civils, sauf ceux confiés à un mandataire.",
+       "En curatelle simple, vous gérez le quotidien. Un prêt ou une vente demandent l’assistance du curateur.",
+       "Le juge peut aussi fixer une liste d’actes sur mesure : c’est la curatelle aménagée."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "sp_sauvegarde",
+      "sp_curatelle",
+      "sp_tutelle"
+     ]
+    },
+    {
+     "titre": "Vous gardez le droit de voter",
+     "texte": [
+      "Sous curatelle ou tutelle, vous pouvez voter.",
+      "Vous choisissez votre lieu de vie.",
+      "Vous pouvez vous marier après avoir informé votre protecteur."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les droits gardés",
+      "entetes": [
+       "Droit",
+       "Curatelle",
+       "Tutelle"
+      ],
+      "lignes": [
+       [
+        "Voter",
+        "Oui",
+        "Oui, soi-même"
+       ],
+       [
+        "Choisir sa résidence",
+        "Oui",
+        "Oui"
+       ],
+       [
+        "Se marier",
+        "Informer le curateur",
+        "Informer le tuteur"
+       ],
+       [
+        "Voir ses proches",
+        "Oui",
+        "Oui"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Vote, santé et actes personnels",
+      "texte": [
+       "En tutelle, vous pouvez voter par procuration. Elle ne peut pas aller à un tuteur professionnel. Ni au personnel de votre établissement. Ni à un salarié à domicile.",
+       "Pour sa santé, la personne en tutelle décide elle-même si elle peut consentir.",
+       "Certains actes restent strictement personnels, comme reconnaître un enfant.",
+       "Un testament en tutelle demande l’autorisation préalable du juge."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Ces droits sont fixés par la loi et expliqués par le service public.",
+       "Le Comité de l’ONU demande encore la fin d’une limite : être élu sous certaines mesures."
+      ]
+     },
+     "sources": [
+      "sp_tutelle",
+      "sp_curatelle",
+      "onu2021",
+      "l72_1"
+     ]
+    },
+    {
+     "titre": "Chaque mesure a une durée limitée",
+     "texte": [
+      "La mesure ne dure pas sans contrôle.",
+      "Le juge la réexamine avant sa fin.",
+      "Vous pouvez contester la tutelle pendant 15 jours."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les durées habituelles",
+      "entetes": [
+       "Mesure",
+       "Durée"
+      ],
+      "lignes": [
+       [
+        "Sauvegarde",
+        "1 an, renouvelable 1 fois"
+       ],
+       [
+        "Curatelle",
+        "5 ans au plus, renouvelable"
+       ],
+       [
+        "Tutelle",
+        "5 ans en général"
+       ],
+       [
+        "MAJ",
+        "2 ans, 4 au plus"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Certificat et durées longues",
+      "texte": [
+       "La demande de tutelle exige un certificat d’un médecin inscrit sur la liste du procureur.",
+       "Ce certificat coûte 192 €, montant affiché en décembre 2026.",
+       "Si l’état ne semble pas pouvoir s’améliorer, la tutelle peut aller jusqu’à 10 ans.",
+       "Au renouvellement, un juge peut exceptionnellement aller jusqu’à 20 ans. Il faut un avis médical.",
+       "Une curatelle peut aussi, dans ce cas, se renouveler jusqu’à 20 ans.",
+       "La décision du juge qui ouvre une sauvegarde ne se conteste pas."
+      ]
+     },
+     "critique": null,
+     "sources": [
+      "sp_tutelle",
+      "sp_curatelle",
+      "sp_sauvegarde",
+      "sp_masp"
+     ]
+    },
+    {
+     "titre": "Un comité de l’ONU critique la tutelle",
+     "texte": [
+      "La France applique la Convention de l’ONU sur le handicap.",
+      "Son article 12 porte sur la capacité de décider.",
+      "En 2021, le comité demande de développer la décision accompagnée.",
+      "Il veut supprimer la décision prise à la place."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Un débat ouvert",
+      "colonnes": [
+       {
+        "titre": "Comité de l’ONU",
+        "items": [
+         "Aider à décider",
+         "Respecter la volonté",
+         "Ne plus remplacer"
+        ]
+       },
+       {
+        "titre": "Des auteurs critiques",
+        "items": [
+         "Risque pour la santé",
+         "Risque pour les droits",
+         "Débat à élargir"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les textes du débat",
+      "texte": [
+       "La Convention a été publiée en France par un décret du 1er avril 2010.",
+       "Le 7 septembre 2021, le Comité recommande d’abroger la prise de décisions substitutive.",
+       "Il s’appuie sur son Observation générale n° 1, de 2014.",
+       "En 2015, des auteurs ont jugé cette lecture risquée pour la santé, la justice, la liberté et la vie."
+      ]
+     },
+     "critique": {
+      "force": 1,
+      "texte": [
+       "Il s’agit d’un débat de droit et d’éthique. Il n’est pas tranché.",
+       "La critique de 2015 est une prise de position, pas une étude d’effets.",
+       "Pour les soins, la décision partagée est étudiée. Ses preuves restent surtout de faible certitude."
+      ]
+     },
+     "sources": [
+      "onu_decret",
+      "onu2021",
+      "freeman2015",
+      "aoki2022",
+      "has2022"
+     ]
+    }
+   ],
+   "messages": [
+    "La mesure la moins contraignante qui suffit doit être choisie.",
+    "Une personne protégée garde des droits, dont le vote.",
+    "Un comité de l’ONU demande d’aider à décider sans remplacer."
+   ],
+   "quiz": [
+    {
+     "question": "Quelle mesure judiciaire dure au plus 2 ans ?",
+     "choix": [
+      "La tutelle",
+      "La sauvegarde de justice",
+      "La curatelle renforcée"
+     ],
+     "bonne": 1,
+     "explication": "La sauvegarde de justice dure au plus 2 ans.",
+     "sources": [
+      "sp_sauvegarde"
+     ]
+    },
+    {
+     "question": "Qui décide d’une curatelle ?",
+     "choix": [
+      "La famille seule",
+      "Le médecin seul",
+      "Le juge"
+     ],
+     "bonne": 2,
+     "explication": "Le juge des contentieux de la protection décide.",
+     "sources": [
+      "sp_curatelle"
+     ]
+    },
+    {
+     "question": "Que peut faire une personne en tutelle ?",
+     "choix": [
+      "Voter elle-même",
+      "Laisser son tuteur voter à sa place",
+      "Faire un testament sans le juge"
+     ],
+     "bonne": 0,
+     "explication": "Elle garde le droit de voter.",
+     "sources": [
+      "sp_tutelle"
+     ]
+    }
+   ],
+   "droit": true
+  }
+ ],
+ "glossaire": {
+  "CIF": "Classification de l’OMS sur le fonctionnement, le handicap et la santé.",
+  "stigmatisation": "Jugement négatif qui met une personne à l’écart.",
+  "neurodéveloppement": "Développement du cerveau. L’autisme et la déficience intellectuelle en relèvent.",
+  "MDPH": "Maison départementale des personnes handicapées. Elle reçoit les demandes.",
+  "CDAPH": "Commission de la MDPH qui décide des droits liés au handicap.",
+  "AAH": "Allocation aux adultes handicapés. C’est une somme versée chaque mois.",
+  "taux d’incapacité": "Note qui mesure les effets du handicap sur la vie.",
+  "PCH": "Prestation de compensation du handicap. Elle finance des aides.",
+  "RQTH": "Reconnaissance de la qualité de travailleur handicapé.",
+  "CMI": "Carte mobilité inclusion.",
+  "non-recours": "Un droit ouvert que la personne n’utilise pas.",
+  "SAVS": "Service d’accompagnement à la vie sociale.",
+  "SAMSAH": "Service d’accompagnement médico-social pour adultes handicapés.",
+  "GEM": "Groupe d’entraide mutuelle. Une association animée par ses adhérents.",
+  "méta-analyse": "Calcul qui réunit les résultats de plusieurs études.",
+  "ESAT": "Établissement et service d’accompagnement par le travail.",
+  "MASP": "Mesure d’accompagnement social personnalisé.",
+  "MAJ": "Mesure d’accompagnement judiciaire.",
+  "mandat de protection future": "Document qui désigne à l’avance la personne qui vous aidera.",
+  "habilitation familiale": "Autorisation donnée par un juge à un proche pour aider ou représenter.",
+  "curatelle": "Mesure où un curateur vous assiste pour certains actes.",
+  "tutelle": "Mesure où un tuteur vous représente pour certains actes."
+ },
+ "sources": {
+  "oms_cif": {
+   "apa": "Organisation mondiale de la Santé. (s. d.). International Classification of Functioning, Disability and Health (ICF).",
+   "url": "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "OMS, CIF"
+  },
+  "ravaud2009": {
+   "apa": "Ravaud, J.-F. (2009). Définition, classification et épidémiologie du handicap. La Revue du praticien, 59(8), 1067-1074.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19894442",
+   "doi": null,
+   "nature": "revue"
+  },
+  "cnsa_guide": {
+   "apa": "Caisse nationale de solidarité pour l’autonomie. (2013). Guide des éligibilités pour les décisions prises dans les maisons départementales des personnes handicapées.",
+   "url": "https://www.cnsa.fr/sites/default/files/2024-04/PUB-guide-eligibilites-MDPH.pdf",
+   "doi": null,
+   "nature": "recommandation",
+   "court": "CNSA, 2013",
+   "droit": true
+  },
+  "puiseux2023": {
+   "apa": "Puiseux, C. (2023). Handicap et parentalité : une antinomie à dépasser, un accompagnement à construire. Revue suisse de pédagogie spécialisée, 13(3), 13-17. https://doi.org/10.57161/r2023-03-03",
+   "url": "https://doi.org/10.57161/r2023-03-03",
+   "doi": "10.57161/r2023-03-03",
+   "nature": "revue"
+  },
+  "canneva2017": {
+   "apa": "Canneva, J. (2017). La reconnaissance de handicap psychique. Journal du droit de la santé et de l’assurance maladie, 16(2), 26-28. https://doi.org/10.3917/jdsam.172.0026",
+   "url": "https://doi.org/10.3917/jdsam.172.0026",
+   "doi": "10.3917/jdsam.172.0026",
+   "nature": "revue"
+  },
+  "loi1975": {
+   "apa": "Loi n° 75-534 du 30 juin 1975 d’orientation en faveur des personnes handicapées.",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000333976/",
+   "doi": null,
+   "nature": "loi",
+   "court": "Loi du 30 juin 1975",
+   "droit": true
+  },
+  "strategie": {
+   "apa": "handicap.gouv.fr. (s. d.). Stratégie quinquennale de l’évolution de l’offre médico-sociale : volet handicap psychique.",
+   "url": "https://handicap.gouv.fr/IMG/pdf/strategie_quinquennale_de_l_evolution_de_l_offre_medico-sociale_volet_handicap_psychique.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Stratégie handicap psychique"
+  },
+  "handicapgouv": {
+   "apa": "handicap.gouv.fr. (2017). Mieux prendre en compte le handicap psychique.",
+   "url": "https://handicap.gouv.fr/mieux-prendre-en-compte-le-handicap-psychique",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "handicap.gouv.fr, 2017"
+  },
+  "morris2020": {
+   "apa": "Morris-Rosendahl, D. J., & Crocq, M.-A. (2020). Neurodevelopmental disorders: The history and future of a diagnostic concept. Dialogues in Clinical Neuroscience, 22(1), 65-72. https://doi.org/10.31887/DCNS.2020.22.1/macrocq",
+   "url": "https://doi.org/10.31887/DCNS.2020.22.1/macrocq",
+   "doi": "10.31887/DCNS.2020.22.1/macrocq",
+   "nature": "revue"
+  },
+  "schaefer2013": {
+   "apa": "Schaefer, J., Giangrande, E., Weinberger, D. R., & Dickinson, D. (2013). The global cognitive impairment in schizophrenia: Consistent over decades and around the world. Schizophrenia Research, 150(1), 42-50. https://doi.org/10.1016/j.schres.2013.07.009",
+   "url": "https://doi.org/10.1016/j.schres.2013.07.009",
+   "doi": "10.1016/j.schres.2013.07.009",
+   "nature": "meta-analyse"
+  },
+  "clement2015": {
+   "apa": "Clement, S., Schauman, O., Graham, T., Maggioni, F., Evans-Lacko, S., Bezborodovs, N., Morgan, C., Rüsch, N., Brown, J. S. L., & Thornicroft, G. (2015). What is the impact of mental health-related stigma on help-seeking? A systematic review of quantitative and qualitative studies. Psychological Medicine, 45(1), 11-27. https://doi.org/10.1017/S0033291714000129",
+   "url": "https://doi.org/10.1017/S0033291714000129",
+   "doi": "10.1017/S0033291714000129",
+   "nature": "revue"
+  },
+  "mph_dossier": {
+   "apa": "Mon Parcours Handicap. (2026). Le dépôt du dossier et le traitement de la demande par la maison départementale des personnes handicapées.",
+   "url": "https://www.monparcourshandicap.gouv.fr/aides/le-depot-du-dossier-et-le-traitement-de-la-demande-par-la-maison-departementale-des-personnes",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, dossier",
+   "droit": true
+  },
+  "sp_aah": {
+   "apa": "Service-Public.fr. (s. d.). Allocation aux adultes handicapés (AAH).",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12242",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, AAH",
+   "droit": true
+  },
+  "decret_aah": {
+   "apa": "Décret n° 2026-229 du 30 mars 2026 portant revalorisation de l’allocation aux adultes handicapés.",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053734356",
+   "doi": null,
+   "nature": "loi",
+   "court": "Décret 2026-229",
+   "droit": true
+  },
+  "decret_pch": {
+   "apa": "Décret n° 2022-570 du 19 avril 2022 relatif à la prestation de compensation mentionnée à l’article D. 245-9 du code de l’action sociale et des familles.",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045602169",
+   "doi": null,
+   "nature": "loi",
+   "court": "Décret 2022-570",
+   "droit": true
+  },
+  "mph_pch": {
+   "apa": "Mon Parcours Handicap. (2026). La PCH pour les personnes atteintes de troubles mentaux, psychiques, cognitifs ou du neurodéveloppement.",
+   "url": "https://www.monparcourshandicap.gouv.fr/aides/la-pch-pour-les-personnes-atteintes-de-troubles-mentaux-psychiques-cognitifs-ou-du",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, PCH",
+   "droit": true
+  },
+  "weber2017": {
+   "apa": "Weber, F., Bourdais, J., Giordano, G., Lemasson, V., Quidu, F., Roussel, P., Blum, P., Heinry, H., Minoc, J., & Neuberg, S. (2017). Entre accompagnement médico-social du handicap psychique et soin psychiatrique : étude de trajectoires de malades mentaux en Île-de-France [rapport de recherche]. HAL, hal-01584403.",
+   "url": "https://www.cnsa.fr/sites/default/files/2026-09/RESULT_RECH_165-WEBER-Rapport-final.pdf",
+   "doi": null,
+   "nature": "etude"
+  },
+  "ddd2025": {
+   "apa": "Défenseur des droits. (2025, 2 avril). Contribution à la mission d’évaluation de la loi du 11 février 2005.",
+   "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-05/ddd_contribution_mission-evaluation-loi-11-fevrier-2005.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Défenseur des droits, 2025",
+   "droit": true
+  },
+  "mph_rqth": {
+   "apa": "Mon Parcours Handicap. (s. d.). La reconnaissance de la qualité de travailleur handicapé (RQTH).",
+   "url": "https://www.monparcourshandicap.gouv.fr/aides/la-reconnaissance-de-la-qualite-de-travailleur-handicape-rqth",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, RQTH",
+   "droit": true
+  },
+  "sp_cmi": {
+   "apa": "Service-Public.fr. (s. d.). Carte mobilité inclusion (CMI).",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34049",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, CMI",
+   "droit": true
+  },
+  "mph_samsah": {
+   "apa": "Mon Parcours Handicap. (s. d.). Qu’est-ce qu’un service d’accompagnement médico-social pour adultes handicapés (SAMSAH) ?",
+   "url": "https://www.monparcourshandicap.gouv.fr/logement/quest-ce-quun-service-daccompagnement-medico-social-pour-adultes-handicapes",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, SAMSAH",
+   "droit": true
+  },
+  "cnsa_gem": {
+   "apa": "Caisse nationale de solidarité pour l’autonomie. (2025). Groupes d’entraide mutuelle : synthèse des rapports d’activité 2022-2023.",
+   "url": "https://www.cnsa.fr/sites/default/files/2025-10/PUB-GEM_rapport_annuel_2022-2023_VF_0.pdf",
+   "doi": null,
+   "nature": "statistique",
+   "court": "CNSA, 2025"
+  },
+  "mckay2018": {
+   "apa": "McKay, C., Nugent, K. L., Johnsen, M., Eaton, W. W., & Lidz, C. W. (2018). A systematic review of evidence for the Clubhouse model of psychosocial rehabilitation. Administration and Policy in Mental Health, 45(1), 28-47. https://doi.org/10.1007/s10488-016-0760-3",
+   "url": "https://doi.org/10.1007/s10488-016-0760-3",
+   "doi": "10.1007/s10488-016-0760-3",
+   "nature": "revue"
+  },
+  "lloydevans2014": {
+   "apa": "Lloyd-Evans, B., Mayo-Wilson, E., Harrison, B., Istead, H., Brown, E., Pilling, S., Johnson, S., & Kendall, T. (2014). A systematic review and meta-analysis of randomised controlled trials of peer support for people with severe mental illness. BMC Psychiatry, 14, 39. https://doi.org/10.1186/1471-244X-14-39",
+   "url": "https://doi.org/10.1186/1471-244X-14-39",
+   "doi": "10.1186/1471-244X-14-39",
+   "nature": "meta-analyse"
+  },
+  "jambawo2024": {
+   "apa": "Jambawo, S. M., Owolewa, R., & Jambawo, T. T. (2024). The effectiveness of peer support on the recovery and empowerment of people with schizophrenia: A systematic review and meta-analysis. Schizophrenia Research, 274, 270-279. https://doi.org/10.1016/j.schres.2024.10.006",
+   "url": "https://doi.org/10.1016/j.schres.2024.10.006",
+   "doi": "10.1016/j.schres.2024.10.006",
+   "nature": "meta-analyse"
+  },
+  "residence_accueil": {
+   "apa": "Ministère chargé du logement. (2021, mai). Les résidences accueil [fiche pratique].",
+   "url": "https://www.financement-logement-social.logement.gouv.fr/IMG/pdf/06_fiche_pratique_les-residences-accueil__ra_-mai_20211_cle2427d2.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Ministère du Logement, 2021",
+   "droit": true
+  },
+  "mas": {
+   "apa": "Mon Parcours Handicap. (s. d.). MAS (maison d’accueil spécialisée) : définition.",
+   "url": "https://www.monparcourshandicap.gouv.fr/glossaire/mas",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, MAS"
+  },
+  "fam": {
+   "apa": "Mon Parcours Handicap. (s. d.). FAM (foyer d’accueil médicalisé) : définition.",
+   "url": "https://www.monparcourshandicap.gouv.fr/glossaire/fam",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, FAM"
+  },
+  "foyer_vie": {
+   "apa": "Mon Parcours Handicap. (s. d.). Foyer de vie (occupationnel) : définition.",
+   "url": "https://www.monparcourshandicap.gouv.fr/glossaire/foyer-de-vie-occupationnel",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, foyer de vie"
+  },
+  "tinland2020": {
+   "apa": "Tinland, A., Loubière, S., Boucekine, M., Boyer, L., Fond, G., Girard, V., & Auquier, P. (2020). Effectiveness of a housing support team intervention with a recovery-oriented approach on hospital and emergency department use by homeless people with severe mental illness: A randomised controlled trial. Epidemiology and Psychiatric Sciences, 29, e169. https://doi.org/10.1017/S2045796020000785",
+   "url": "https://doi.org/10.1017/S2045796020000785",
+   "doi": "10.1017/S2045796020000785",
+   "nature": "etude"
+  },
+  "loubiere2022": {
+   "apa": "Loubière, S., Lemoine, C., Boucekine, M., Boyer, L., Girard, V., Tinland, A., Auquier, P., & French Housing First Study Group. (2022). Housing First for homeless people with severe mental illness: Extended 4-year follow-up and analysis of recovery and housing stability from the randomized Un Chez Soi d’Abord trial. Epidemiology and Psychiatric Sciences, 31, e14. https://doi.org/10.1017/S2045796022000026",
+   "url": "https://doi.org/10.1017/S2045796022000026",
+   "doi": "10.1017/S2045796022000026",
+   "nature": "etude"
+  },
+  "aubry2020": {
+   "apa": "Aubry, T., Bloch, G., Brcic, V., Saad, A., Magwood, O., Abdalla, T., Alkhateeb, Q., Xie, E., Mathew, C., Hannigan, T., Costello, C., Thavorn, K., Stergiopoulos, V., Tugwell, P., & Pottie, K. (2020). Effectiveness of permanent supportive housing and income assistance interventions for homeless individuals in high-income countries: A systematic review. The Lancet Public Health, 5(6), e342-e360. https://doi.org/10.1016/S2468-2667(20)30055-4",
+   "url": "https://doi.org/10.1016/S2468-2667(20)30055-4",
+   "doi": "10.1016/S2468-2667(20)30055-4",
+   "nature": "meta-analyse"
+  },
+  "baxter2019": {
+   "apa": "Baxter, A. J., Tweed, E. J., Katikireddi, S. V., & Thomson, H. (2019). Effects of Housing First approaches on health and well-being of adults who are homeless or at risk of homelessness: Systematic review and meta-analysis of randomised controlled trials. Journal of Epidemiology and Community Health, 73(5), 379-387. https://doi.org/10.1136/jech-2018-210981",
+   "url": "https://doi.org/10.1136/jech-2018-210981",
+   "doi": "10.1136/jech-2018-210981",
+   "nature": "meta-analyse"
+  },
+  "suijkerbuijk2017": {
+   "apa": "Suijkerbuijk, Y. B., Schaafsma, F. G., van Mechelen, J. C., Ojajärvi, A., Corbière, M., & Anema, J. R. (2017). Interventions for obtaining and maintaining employment in adults with severe mental illness, a network meta-analysis. Cochrane Database of Systematic Reviews, 9(9), CD011867. https://doi.org/10.1002/14651858.CD011867.pub2",
+   "url": "https://doi.org/10.1002/14651858.CD011867.pub2",
+   "doi": "10.1002/14651858.CD011867.pub2",
+   "nature": "meta-analyse"
+  },
+  "frederick2019": {
+   "apa": "Frederick, D. E., & VanderWeele, T. J. (2019). Supported employment: Meta-analysis and review of randomized controlled trials of individual placement and support. PLoS ONE, 14(2), e0212208. https://doi.org/10.1371/journal.pone.0212208",
+   "url": "https://doi.org/10.1371/journal.pone.0212208",
+   "doi": "10.1371/journal.pone.0212208",
+   "nature": "meta-analyse"
+  },
+  "dewinter2022": {
+   "apa": "de Winter, L., Couwenbergh, C., van Weeghel, J., Sanches, S., Michon, H., & Bond, G. R. (2022). Who benefits from individual placement and support? A meta-analysis. Epidemiology and Psychiatric Sciences, 31, e50. https://doi.org/10.1017/S2045796022000300",
+   "url": "https://doi.org/10.1017/S2045796022000300",
+   "doi": "10.1017/S2045796022000300",
+   "nature": "meta-analyse"
+  },
+  "metcalfe2018": {
+   "apa": "Metcalfe, J. D., Drake, R. E., & Bond, G. R. (2018). Economic, labor, and regulatory moderators of the effect of individual placement and support among people with severe mental illness: A systematic review and meta-analysis. Schizophrenia Bulletin, 44(1), 22-31. https://doi.org/10.1093/schbul/sbx132",
+   "url": "https://doi.org/10.1093/schbul/sbx132",
+   "doi": "10.1093/schbul/sbx132",
+   "nature": "meta-analyse"
+  },
+  "mueser2014": {
+   "apa": "Mueser, K. T., & McGurk, S. R. (2014). Supported employment for persons with serious mental illness: Current status and future directions. L’Encéphale, 40(Suppl. 2), S45-S56. https://doi.org/10.1016/j.encep.2014.04.008",
+   "url": "https://doi.org/10.1016/j.encep.2014.04.008",
+   "doi": "10.1016/j.encep.2014.04.008",
+   "nature": "revue"
+  },
+  "an_rapport": {
+   "apa": "Assemblée nationale. (2025). Rapport n° 2234 de la commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société (tome I).",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2234-tI.html",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Assemblée nationale, rapport n° 2234"
+  },
+  "loi2016": {
+   "apa": "Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, article 52.",
+   "url": "https://www.legifrance.gouv.fr/loda/article_lc/JORFARTI000032984253",
+   "doi": null,
+   "nature": "loi",
+   "court": "Loi du 8 août 2016",
+   "droit": true
+  },
+  "mph_esat": {
+   "apa": "Mon Parcours Handicap. (s. d.). Esat : des nouveaux droits pour les travailleurs handicapés.",
+   "url": "https://www.monparcourshandicap.gouv.fr/actualite/esat-des-nouveaux-droits-pour-les-travailleurs-handicapes",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, ESAT",
+   "droit": true
+  },
+  "has2022": {
+   "apa": "Haute Autorité de santé. (2024). Accompagner la personne nécessitant une mesure de protection juridique [recommandation de bonne pratique].",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2025-01/accompagner_la_personne_necessitant_une_mesure_de_protection_juridique_recommandation.pdf",
+   "doi": null,
+   "nature": "recommandation",
+   "court": "HAS, 2024"
+  },
+  "civil425": {
+   "apa": "Code civil, articles 415, 425 et 428.",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000006136231/",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code civil, 425",
+   "droit": true
+  },
+  "justice_mpf": {
+   "apa": "Justice.fr. (s. d.). Mandat de protection future.",
+   "url": "https://www.justice.fr/fiche/mandat-protection-future",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Justice.fr, mandat",
+   "droit": true
+  },
+  "raoul2022": {
+   "apa": "Raoul-Cormeil, G. (2022). L’habilitation familiale (C. civ., art. 494-1 à 494-12) : mesure de protection juridique des majeurs. JurisClasseur Civil Code. HAL, hal-04896318.",
+   "url": "https://hal.science/hal-04896318",
+   "doi": null,
+   "nature": "revue"
+  },
+  "sp_masp": {
+   "apa": "Service-Public.fr. (s. d.). Mesure d’accompagnement social personnalisé (Masp) ou judiciaire (Maj).",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1336",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, MASP et MAJ",
+   "droit": true
+  },
+  "sp_sauvegarde": {
+   "apa": "Service-Public.fr. (s. d.). Sauvegarde de justice d’un majeur.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2075",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, sauvegarde",
+   "droit": true
+  },
+  "sp_curatelle": {
+   "apa": "Service-Public.fr. (s. d.). Curatelle d’une personne majeure.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2094",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, curatelle",
+   "droit": true
+  },
+  "sp_tutelle": {
+   "apa": "Service-Public.fr. (s. d.). Tutelle d’une personne majeure.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2120",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, tutelle",
+   "droit": true
+  },
+  "onu2021": {
+   "apa": "Comité des droits des personnes handicapées. (2021). Observations finales concernant le rapport initial de la France (CRPD/C/FRA/CO/1). Organisation des Nations Unies.",
+   "url": "https://documents.un.org/doc/undoc/gen/g21/269/73/pdf/g2126973.pdf",
+   "doi": null,
+   "nature": "recommandation",
+   "court": "Comité de l’ONU, 2021",
+   "droit": true
+  },
+  "onu_decret": {
+   "apa": "Décret n° 2010-356 du 1er avril 2010 portant publication de la convention relative aux droits des personnes handicapées.",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022055392",
+   "doi": null,
+   "nature": "loi",
+   "court": "Décret 2010-356",
+   "droit": true
+  },
+  "freeman2015": {
+   "apa": "Freeman, M. C., Kolappa, K., de Almeida, J. M. C., Kleinman, A., Makhashvili, N., Phakathi, S., Saraceno, B., & Thornicroft, G. (2015). Reversing hard won victories in the name of human rights: A critique of the General Comment on Article 12 of the UN Convention on the Rights of Persons with Disabilities. The Lancet Psychiatry, 2(9), 844-850. https://doi.org/10.1016/S2215-0366(15)00218-7",
+   "url": "https://doi.org/10.1016/S2215-0366(15)00218-7",
+   "doi": "10.1016/S2215-0366(15)00218-7",
+   "nature": "revue"
+  },
+  "aoki2022": {
+   "apa": "Aoki, Y., Yaju, Y., Utsumi, T., Sanyaolu, L., Storm, M., Takaesu, Y., Watanabe, K., Watanabe, N., Duncan, E., & Edwards, A. G. K. (2022). Shared decision-making interventions for people with mental health conditions. Cochrane Database of Systematic Reviews, 11(11), CD007297. https://doi.org/10.1002/14651858.CD007297.pub3",
+   "url": "https://doi.org/10.1002/14651858.CD007297.pub3",
+   "doi": "10.1002/14651858.CD007297.pub3",
+   "nature": "meta-analyse"
+  },
+  "sp_esat": {
+   "apa": "Service-Public. (2026, 1er décembre). Travail en ESAT, fiche F1654.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1654",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, ESAT",
+   "droit": true
+  },
+  "mph_savs": {
+   "apa": "Mon Parcours Handicap. (s. d.). Qu’est-ce qu’un service d’accompagnement à la vie sociale (SAVS) ?",
+   "url": "https://www.monparcourshandicap.gouv.fr/logement/quest-ce-quun-service-daccompagnement-la-vie-sociale-savs",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, SAVS",
+   "droit": true
+  },
+  "manche": {
+   "apa": "Département de la Manche. (2025). Aide sociale aux personnes handicapées en SAVS, SAMSAH et service à domicile, fiche 19.",
+   "url": "https://www.manche.fr/wp-content/uploads/2025/03/Fiche-19-AIDE-SOCIALE-PH-en-SAVS-SAMSAH-et-SAD.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Département de la Manche, 2025",
+   "droit": true
+  },
+  "l72_1": {
+   "apa": "Code électoral, art. L72-1.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038267438",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code électoral, L. 72-1",
+   "droit": true
+  },
+  "deconj": {
+   "apa": "Mon Parcours Handicap. (2023). Déconjugalisation de l’AAH.",
+   "url": "https://www.monparcourshandicap.gouv.fr/sites/default/files/2023-10/Plaquette%20D%C3%A9conjugalisation%20AAH%202023.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, 2023",
+   "droit": true
+  },
+  "sp_rqth": {
+   "apa": "Service-Public. (s. d.). Reconnaissance de la qualité de travailleur handicapé, fiche F1650.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1650",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, RQTH",
+   "droit": true
+  },
+  "sp_habilitation": {
+   "apa": "Service-Public. (s. d.). Habilitation familiale, fiche F33367.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33367",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, habilitation",
+   "droit": true
+  },
+  "numeros": {
+   "apa": "Service-Public. (2026, 3 décembre). Numéros d’urgence et d’écoute, fiche F33954.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, 2026"
+  }
+ },
+ "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",
+ "juriste": "à relire"
+}

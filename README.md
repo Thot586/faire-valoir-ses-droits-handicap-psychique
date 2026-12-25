@@ -1,0 +1,57 @@
+# Handicap psychique : faire valoir ses droits
+
+Comprendre, demander, vivre et se protéger en France. 4 chapitres, 61 sources, 3 messages clés par chapitre.
+
+État : contrôle scientifique fait le 25 décembre 2026, voir `docs/controle-scientifique.md`. Les pages de droit n'ont pas encore été relues par un juriste : elles le disent.
+
+## Les messages clés
+
+### 1. Comprendre le handicap psychique
+
+- Le handicap naît de la rencontre entre une personne et son environnement.
+- Depuis 2005, la loi nomme le handicap psychique.
+- Les besoins varient : le diagnostic seul ne suffit pas.
+
+### 2. Demander ses droits à la MDPH
+
+- La vie quotidienne compte, pas seulement le diagnostic.
+- AAH, PCH, RQTH et CMI répondent à des besoins différents.
+- Après un refus, les délais de recours sont courts.
+
+### 3. Habiter, être accompagné, travailler
+
+- L’accompagnement se choisit selon les besoins de la personne.
+- Un logement stable avec une équipe est possible après la rue.
+- Un soutien individuel aide à obtenir un emploi ordinaire.
+
+### 4. Être protégé en gardant ses droits
+
+- La mesure la moins contraignante qui suffit doit être choisie.
+- Une personne protégée garde des droits, dont le vote.
+- Un comité de l’ONU demande d’aider à décider sans remplacer.
+
+## Voir le cours
+
+En ligne : https://thot586.github.io/faire-valoir-ses-droits-handicap-psychique/
+
+Ou ouvrir `index.html` dans un navigateur. La page est seule : elle n'a pas besoin d'internet.
+
+- Avancer : Espace, Entrée, flèche droite, Page suivante, ou le bouton. Au téléphone, glisser le doigt.
+- Reculer : Maj + Espace, flèche gauche, Page précédente.
+- Le menu en haut à gauche ouvre le plan. Un mot souligné montre son explication.
+- L'impression donne une version sur papier.
+
+## Modifier le cours
+
+Tout le contenu est dans `cours.json`. Python 3 suffit.
+
+```bash
+python3 outils/controle.py cours.json     # textes, sources et forme
+python3 outils/construire.py              # refait index.html
+node outils/regarde.js index.html /tmp/vues   # essai à 7 tailles d'écran, demande Playwright
+```
+
+## Auteur et licence
+
+Dr FENOHASINA T.J. Felicien, psychiatre. Licence CC BY-NC-SA 4.0 pour le texte : voir `LICENCE.md`.
+Les situations sont fictives. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique.
