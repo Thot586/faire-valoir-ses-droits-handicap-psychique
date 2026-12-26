@@ -53,13 +53,15 @@
      "Depuis 8 mois, il n’ouvre plus son courrier."
     ],
     "issue": [
-     "Une bonne conversation n’écarte pas un handicap.",
-     "L’évaluation regarde la vie quotidienne sur la durée.",
-     "Une demande à la maison du handicap est possible."
+     "Sa situation peut relever d’un handicap, malgré une bonne conversation.",
+     "Lui dire : « 8 mois sans ouvrir le courrier, ça doit peser. Qu’est-ce qui bloque ? »",
+     "L’évaluation regarde la vie quotidienne sur la durée, avec des exemples datés.",
+     "S’il est d’accord, préparer avec lui une demande à la maison du handicap."
     ],
     "incertain": [
-     "Le taux d’incapacité reste à évaluer.",
-     "Les besoins peuvent changer avec le temps."
+     "Son taux d’incapacité reste à évaluer.",
+     "La raison du courrier fermé reste à comprendre avec lui.",
+     "Ses besoins peuvent changer avec le temps."
     ]
    },
    "ecrans": [
@@ -258,7 +260,7 @@
      "titre": "Les besoins d’aide changent avec le temps",
      "texte": [
       "Les signes d’un trouble psychique peuvent varier.",
-      "Une bonne période ne dit pas tout.",
+      "Une bonne période ne montre pas toutes les difficultés.",
       "L’aide doit donc être ajustée régulièrement."
      ],
      "schema": {
@@ -356,6 +358,46 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : dire ce qui ne se voit pas",
+    "items": [
+     {
+      "moment": "Le médecin remplit votre certificat et dit : « Vous avez l’air en forme. »",
+      "dire": "« Aujourd’hui ça va, et ça me fait du bien. Mais depuis 8 mois, je n’ouvre plus mon courrier. Pouvez-vous décrire aussi les mauvaises semaines ? »",
+      "pourquoi": "Le mieux du jour est reconnu. Les difficultés qui durent sont dites aussi.",
+      "bloque": {
+       "si": "Si les mots ne viennent pas pendant la consultation :",
+       "alors": "tendez une feuille préparée avant. Notez-y 3 situations récentes, avec leur date."
+      }
+     },
+     {
+      "moment": "Son frère dit : « Avec son diplôme, il peut ouvrir son courrier. »",
+      "dire": "« Voir les lettres s’entasser chez lui, c’est usant et inquiétant. Un trouble psychique peut gêner la mémoire et l’attention, malgré un diplôme. Cherchons avec lui à quel moment ça bloque. »",
+      "pourquoi": "La fatigue du frère est reconnue avant l’explication. La personne n’est pas accusée.",
+      "bloque": {
+       "si": "Si le frère répond que c’est de la paresse :",
+       "alors": "avec son accord, notez les gestes du quotidien pendant 2 semaines. Marquez ce qui est fait seul, avec aide, ou pas du tout."
+      }
+     },
+     {
+      "moment": "La personne dit : « Demander de l’aide ? Je serai le fou du quartier. »",
+      "dire": "« Cette peur se comprend, le regard des autres peut faire très mal. De qui redoutez-vous le plus qu’il l’apprenne ? »",
+      "pourquoi": "La peur est prise au sérieux. Une peur précise se discute mieux.",
+      "bloque": {
+       "si": "Si elle ne veut rien demander pour l’instant :",
+       "alors": "proposez d’en reparler à une date précise. Parlez aussi d’un groupe d’entraide, ouvert sans décision de la MDPH."
+      }
+     }
+    ],
+    "sources": [
+     "cnsa_guide",
+     "mph_dossier",
+     "handicapgouv",
+     "schaefer2013",
+     "clement2015",
+     "cnsa_gem"
+    ]
+   },
    "messages": [
     "Le handicap naît de la rencontre entre une personne et son environnement.",
     "Depuis 2005, la loi nomme le handicap psychique.",
@@ -452,13 +494,15 @@
      "Son compagnon gagne un bon salaire."
     ],
     "issue": [
+     "Lui dire : « Perdre son travail secoue beaucoup. Voyons ensemble ce que vous pouvez demander. »",
+     "Le dossier peut demander l’AAH, la PCH et la RQTH.",
      "Le salaire du compagnon ne bloque pas l’AAH.",
-     "Il faut un certificat de moins de 12 mois.",
-     "Le dossier peut demander AAH, PCH et RQTH."
+     "Prendre rendez-vous pour un certificat de moins de 12 mois.",
+     "Noter qui fait les courses, et ce qui manque certains jours."
     ],
     "incertain": [
      "Le taux et les effets sur l’emploi restent à évaluer.",
-     "La PCH dépend de conditions précises."
+     "La PCH dépend de conditions précises, dont le temps d’aide nécessaire."
     ]
    },
    "ecrans": [
@@ -798,6 +842,45 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : le dossier, puis le refus",
+    "items": [
+     {
+      "moment": "Devant la partie « vie quotidienne », la personne dit : « Je me débrouille. »",
+      "dire": "« Raconter ce qui ne va pas, ce n’est agréable pour personne. Prenons mardi dernier, depuis le réveil. Qu’avez-vous mangé, et qui a fait les courses ? »",
+      "pourquoi": "La gêne est reconnue. Une journée réelle fait sortir des exemples précis.",
+      "bloque": {
+       "si": "Si elle répond encore que tout va bien :",
+       "alors": "parlez des repas, de la toilette, du courrier et de l’argent. Écrivez des faits : « 3 soirs par semaine, je saute le dîner. » Ou encore : « Sans ma sœur, le frigo reste vide. »"
+      }
+     },
+     {
+      "moment": "Au guichet de la MDPH, le salaire de votre compagnon vous freine.",
+      "dire": "« J’ai perdu mon emploi et je n’ose pas demander. Le salaire de mon compagnon compte-t-il pour mon AAH ? Et qui peut m’aider à remplir le dossier ? »",
+      "pourquoi": "Votre gêne est dite, puis 2 questions précises. Pour une première demande, seules vos ressources comptent.",
+      "bloque": {
+       "si": "Si la réponse reste floue :",
+       "alors": "demandez un rendez-vous et notez sa date. L’équipe de la MDPH peut aider à écrire la partie « vie quotidienne »."
+      }
+     },
+     {
+      "moment": "Après un refus d’AAH, la personne dit : « J’arrête tout. »",
+      "dire": "« Après tous ces papiers, un refus peut vraiment assommer. Quand vous dites “j’arrête tout”, pensez-vous au suicide ? »",
+      "pourquoi": "La déception est reconnue. La question directe permet de repérer un danger.",
+      "bloque": {
+       "si": "Si elle pense au suicide, ou si vous doutez :",
+       "alors": "ne la laissez pas seule. Elle doit voir un soignant le jour même. Appelez le 3114. En urgence, appelez le 15 ou le 112. Sans ce danger, préparez avec elle le recours à la MDPH. Le délai est de 2 mois après réception du refus."
+      }
+     }
+    ],
+    "sources": [
+     "mph_dossier",
+     "sp_aah",
+     "deconj",
+     "mots3114",
+     "numeros"
+    ]
+   },
    "messages": [
     "La vie quotidienne compte, pas seulement le diagnostic.",
     "AAH, PCH, RQTH et CMI répondent à des besoins différents.",
@@ -859,7 +942,7 @@
     {
      "affirmation": "Un GEM demande une décision de la CDAPH.",
      "reponse": false,
-     "explication": "L’adhésion à un GEM se fait sans cette décision.",
+     "explication": "L’adhésion à un GEM se fait sans décision de la CDAPH.",
      "sources": [
       "cnsa_gem"
      ]
@@ -894,9 +977,10 @@
      "Un proche pense qu’il faut d’abord la fin des symptômes."
     ],
     "issue": [
-     "La fin des symptômes n’est pas exigée pour chercher un emploi.",
+     "Lui demander : « Qu’est-ce qui presse le plus, le travail ou le logement ? »",
+     "Au proche : « Votre inquiétude se comprend. Chercher un emploi n’exige pas la fin des symptômes. »",
      "Le soutien individuel à l’emploi accueille toute personne volontaire.",
-     "Une équipe logement et soins peut être discutée."
+     "Une équipe logement et soins peut aussi être discutée avec lui."
     ],
     "incertain": [
      "L’offre près de chez lui reste à vérifier.",
@@ -1222,6 +1306,45 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : un toit, une aide, un travail",
+    "items": [
+     {
+      "moment": "Un proche de M. R. dit : « Qu’il guérisse d’abord, le travail attendra. »",
+      "dire": "« Vous craignez qu’un échec le fasse replonger, et cette inquiétude se comprend. Chercher un emploi n’exige pas la fin des symptômes. Qu’est-ce qui vous rassurerait s’il essaie ? »",
+      "pourquoi": "La crainte du proche est reconnue. Le choix reste à M. R.",
+      "bloque": {
+       "si": "Si le proche reste opposé :",
+       "alors": "rappelez que M. R. veut essayer. Avec son accord, convenez de qui appeler si ça va mal."
+      }
+     },
+     {
+      "moment": "La personne dit : « Pas d’inconnu qui fouille chez moi. »",
+      "dire": "« Chez vous, c’est chez vous, et cette méfiance se comprend. Un service d’accompagnement peut aussi vous recevoir dans ses locaux. Qu’est-ce qui vous pèse le plus en ce moment ? »",
+      "pourquoi": "La méfiance est respectée. L’aide part de ce qui gêne la personne.",
+      "bloque": {
+       "si": "Si elle refuse tout service :",
+       "alors": "parlez d’un GEM. Il ne demande aucune décision de la CDAPH. Précisez qu’il ne donne pas de soins."
+      }
+     },
+     {
+      "moment": "Face à un conseiller, vous voulez travailler mais vous redoutez de craquer.",
+      "dire": "« Je veux travailler, et j’ai peur de ne pas tenir. Le matin, la fatigue me ralentit beaucoup. Quels aménagements ou quel suivi sont possibles ? »",
+      "pourquoi": "L’envie et la peur sont dites ensemble. Le conseiller apprend ce qu’il faut adapter.",
+      "bloque": {
+       "si": "Si une seule voie vous est proposée :",
+       "alors": "demandez à connaître les 3 voies. Ce sont le milieu ordinaire, l’emploi accompagné et l’ESAT. Demandez aussi ce que la RQTH permettrait."
+      }
+     }
+    ],
+    "sources": [
+     "mueser2014",
+     "suijkerbuijk2017",
+     "mph_savs",
+     "cnsa_gem",
+     "mph_rqth"
+    ]
+   },
    "messages": [
     "L’accompagnement se choisit selon les besoins de la personne.",
     "Un logement stable avec une équipe est possible après la rue.",
@@ -1262,7 +1385,7 @@
       "Travailler d’abord en atelier protégé"
      ],
      "bonne": 1,
-     "explication": "La recherche commence vite et le soutien continue.",
+     "explication": "La recherche d’un emploi commence vite. Le soutien continue après l’embauche.",
      "sources": [
       "mueser2014",
       "suijkerbuijk2017"
@@ -1291,7 +1414,7 @@
     {
      "affirmation": "En curatelle, se marier demande l’accord du juge.",
      "reponse": false,
-     "explication": "Il faut informer le curateur avant, sans autorisation.",
+     "explication": "La personne informe son curateur avant. Aucune autorisation n’est demandée.",
      "sources": [
       "sp_curatelle"
      ]
@@ -1318,9 +1441,11 @@
      "Sa fille pense que le diagnostic suffit."
     ],
     "issue": [
+     "À la fille : « Ces dépenses vous ont fait peur, je comprends. »",
      "Le diagnostic ne suffit pas pour une tutelle.",
+     "À Mme T. : « Si une crise revient, que souhaitez-vous pour votre argent ? »",
      "Une solution moins contraignante doit d’abord être cherchée.",
-     "Mme T. peut préparer un mandat de protection future."
+     "Mme T. peut préparer un mandat de protection future."
     ],
     "incertain": [
      "Le risque d’une nouvelle crise reste inconnu.",
@@ -1635,7 +1760,7 @@
       "La France applique la Convention de l’ONU sur le handicap.",
       "Son article 12 porte sur la capacité de décider.",
       "En 2021, le comité demande de développer la décision accompagnée.",
-      "Il veut supprimer la décision prise à la place."
+      "Il veut la fin des décisions prises à la place des personnes."
      ],
      "schema": {
       "type": "comparaison",
@@ -1685,6 +1810,46 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : parler de protection en famille",
+    "items": [
+     {
+      "moment": "La fille de Mme T. dit : « Elle a tout dépensé, je veux une tutelle. »",
+      "dire": "« Vous avez eu peur pour elle, et ces dépenses ont dû vous épuiser. Aujourd’hui elle va bien. Commençons par lui demander ce qu’elle souhaite. »",
+      "pourquoi": "La peur de la fille est reconnue. La volonté de Mme T. est recherchée.",
+      "bloque": {
+       "si": "Si la fille répond que le diagnostic suffit :",
+       "alors": "expliquez qu’il ne suffit pas. Il faut qu’aucune solution plus légère ne convienne. Seul le juge décide, avec un certificat médical."
+      }
+     },
+     {
+      "moment": "Vous êtes Mme T. et votre fille parle de tutelle.",
+      "dire": "« Je comprends que mes dépenses t’aient fait très peur. Moi, j’ai peur qu’on décide sans moi. Préparons un mandat de protection future, maintenant que je vais bien. »",
+      "pourquoi": "Les 2 peurs sont dites. Le mandat désigne à l’avance qui aidera plus tard.",
+      "bloque": {
+       "si": "Si votre fille veut une protection tout de suite :",
+       "alors": "proposez de voir ensemble un médecin ou un travailleur social. Demandez-leur si une procuration bancaire suffirait."
+      }
+     },
+     {
+      "moment": "Une personne en tutelle dit : « Voter, ce n’est plus pour moi. »",
+      "dire": "« Quand d’autres signent pour vous, on peut se sentir mis de côté. Pourtant, voter reste votre droit, et c’est vous qui choisissez. Voulez-vous que nous regardions comment faire ? »",
+      "pourquoi": "Le sentiment d’être écarté est reconnu. Le droit est dit clairement.",
+      "bloque": {
+       "si": "Si quelqu’un veut voter à sa place :",
+       "alors": "rappelez que la personne vote elle-même. Une procuration reste possible. Elle ne peut pas aller à un tuteur professionnel, ni au personnel de son établissement. Un salarié à domicile est exclu aussi."
+      }
+     }
+    ],
+    "sources": [
+     "has2022",
+     "civil425",
+     "justice_mpf",
+     "sp_habilitation",
+     "sp_tutelle",
+     "l72_1"
+    ]
+   },
    "messages": [
     "La mesure la moins contraignante qui suffit doit être choisie.",
     "Une personne protégée garde des droits, dont le vote.",
@@ -2192,6 +2357,13 @@
    "doi": null,
    "nature": "page officielle",
    "court": "Service-Public, 2026"
+  },
+  "mots3114": {
+   "apa": "3114, numéro national de prévention du suicide. (s. d.). Que dire ? Quoi faire ?",
+   "url": "https://3114.fr/je-minquiete-pour-quelquun/le-bon-moment-et-les-bons-mots/",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "3114, que dire"
   }
  },
  "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",

@@ -2,7 +2,7 @@
 
 **[Ouvrir le cours](https://thot586.github.io/faire-valoir-ses-droits-handicap-psychique/)**
 
-Comprendre, demander, vivre et se protéger en France. 4 chapitres, 61 sources, 3 messages clés par chapitre.
+Comprendre, demander, vivre et se protéger en France. 4 chapitres, 62 sources, 3 messages clés par chapitre.
 
 État : contrôle scientifique fait le 25 décembre 2026, voir `docs/controle-scientifique.md`. Les pages de droit n'ont pas encore été relues par un juriste : elles le disent.
 

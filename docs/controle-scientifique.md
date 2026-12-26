@@ -216,3 +216,10 @@ Une étude est le plus souvent lue par son résumé. Un texte de loi est souvent
 | environ 38 de moins. | environ 38 de moins avec ce programme qu’avec l’aide habituelle. | https://doi.org/10.1017/S2045796020000785 |
 | Avec un handicap psychique, les capacités intellectuelles sont en général préservées. | Avec un handicap psychique, les capacités intellectuelles sont en général préservées. Des difficultés de mémoire ou d’attention restent fréquentes. | https://doi.org/10.1016/j.schres.2013.07.009 |
 | Depuis 2023, elle vise aussi les troubles psychiques. | Depuis 2023, elle aide mieux en cas de troubles psychiques. | https://www.monparcourshandicap.gouv.fr/aides/la-pch-pour-les-personnes-atteintes-de-troubles-mentaux-psychiques-cognitifs-ou-du |
+
+## Ajout du 26 décembre 2026 : les écrans « Dans la vraie vie »
+
+Chaque chapitre a 3 moments avec une phrase à dire. Ces phrases sont les nôtres : aucune étude ne les a testées mot à mot.
+Les sources citées soutiennent les faits et la manière d'écouter. Sources ajoutées :
+
+- 3114, que dire : page lue. https://3114.fr/je-minquiete-pour-quelquun/le-bon-moment-et-les-bons-mots/
