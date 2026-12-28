@@ -15,19 +15,19 @@
    ],
    "vrai_faux": [
     {
-     "affirmation": "Un diagnostic suffit pour mesurer un handicap.",
-     "reponse": false,
-     "explication": "Le diagnostic seul ne suffit pas. L’évaluation regarde la vie réelle.",
-     "sources": [
-      "cnsa_guide"
-     ]
-    },
-    {
      "affirmation": "La loi de 2005 a fait entrer le mot « psychique ».",
      "reponse": true,
      "explication": "Avant 2005, les textes nommaient surtout d’autres handicaps.",
      "sources": [
       "canneva2017"
+     ]
+    },
+    {
+     "affirmation": "Un diagnostic suffit pour mesurer un handicap.",
+     "reponse": false,
+     "explication": "Le diagnostic seul ne suffit pas. L’évaluation regarde la vie réelle.",
+     "sources": [
+      "cnsa_guide"
      ]
     },
     {
@@ -62,6 +62,14 @@
      "Son taux d’incapacité reste à évaluer.",
      "La raison du courrier fermé reste à comprendre avec lui.",
      "Ses besoins peuvent changer avec le temps."
+    ],
+    "titre": "M. D. sort très peu de chez lui",
+    "question_suite": "Quel exemple éclaire le mieux le besoin d’aide de M. D. ?",
+    "activite": "Relever une capacité et une difficulté. Formuler une question sur le courrier, puis la comparer avec son voisin.",
+    "piste": "Parler clairement renseigne sur une capacité. Le courrier fermé depuis 8 mois renseigne sur la vie quotidienne.",
+    "sources": [
+     "oms_cif",
+     "cnsa_guide"
     ]
    },
    "ecrans": [
@@ -407,9 +415,9 @@
     {
      "question": "Que regarde la CIF en plus de la santé ?",
      "choix": [
-      "L’environnement de la personne",
-      "Le revenu de la famille",
-      "Le niveau d’études"
+      "L’environnement dans lequel la personne vit",
+      "Le seul revenu disponible",
+      "Le plus haut diplôme obtenu"
      ],
      "bonne": 0,
      "explication": "La CIF tient compte de l’environnement de la personne.",
@@ -444,7 +452,9 @@
       "morris2020"
      ]
     }
-   ]
+   ],
+   "question": "Que change un trouble psychique dans la vie quotidienne ?",
+   "reprise": "Décrire une difficulté quotidienne depuis sa date de début. Préciser l’aide déjà reçue."
   },
   {
    "id": "mdph",
@@ -457,14 +467,6 @@
    ],
    "vrai_faux": [
     {
-     "affirmation": "Le salaire du conjoint réduit toujours l’AAH.",
-     "reponse": false,
-     "explication": "Depuis octobre 2023, le calcul se fait sur vos seules ressources. Exception : vous touchiez déjà l’AAH avant. L’ancien calcul peut alors rester, s’il vous avantage.",
-     "sources": [
-      "sp_aah"
-     ]
-    },
-    {
      "affirmation": "La PCH peut aider pour des troubles psychiques.",
      "reponse": true,
      "explication": "Depuis 2023, elle comprend un soutien à l’autonomie.",
@@ -473,9 +475,18 @@
      ]
     },
     {
-     "affirmation": "Sans réponse après 4 mois, la demande est acceptée.",
+     "affirmation": "Le silence de la CDAPH peut valoir un refus de la demande.",
+     "reponse": true,
+     "explication": "Il faut plus de 4 mois sans réponse. Le délai commence quand la demande est recevable.",
+     "sources": [
+      "sp_aah",
+      "casf_r241_33"
+     ]
+    },
+    {
+     "affirmation": "Le salaire du conjoint réduit toujours l’AAH.",
      "reponse": false,
-     "explication": "Au contraire, ce silence vaut un refus.",
+     "explication": "Depuis octobre 2023, le calcul se fait sur vos seules ressources. Exception : vous touchiez déjà l’AAH avant. L’ancien calcul peut alors rester, s’il vous avantage.",
      "sources": [
       "sp_aah"
      ]
@@ -503,6 +514,16 @@
     "incertain": [
      "Le taux et les effets sur l’emploi restent à évaluer.",
      "La PCH dépend de conditions précises, dont le temps d’aide nécessaire."
+    ],
+    "titre": "Les courses sont devenues difficiles pour Mme L.",
+    "question_suite": "Que vérifier avant de déposer son dossier ?",
+    "activite": "Associer chaque difficulté à une demande possible. Repérer ensuite la pièce du dossier à actualiser.",
+    "piste": "Les courses éclairent le besoin d’aide. La perte d’emploi pose une autre question. Le certificat date de 18 mois.",
+    "sources": [
+     "mph_dossier",
+     "sp_aah",
+     "mph_pch",
+     "mph_rqth"
     ]
    },
    "ecrans": [
@@ -809,7 +830,7 @@
       "items": [
        {
         "titre": "Décision",
-        "texte": "Refus écrit, ou silence de 4 mois"
+        "texte": "Refus écrit ou plus de 4 mois de silence après recevabilité"
        },
        {
         "titre": "Recours à la MDPH",
@@ -828,7 +849,8 @@
      "detail": {
       "titre": "Autres décisions",
       "texte": [
-       "Le silence de la CDAPH pendant 4 mois vaut un rejet.",
+       "Si la CDAPH se tait plus de 4 mois, la demande est refusée.",
+       "Le délai commence quand la demande est recevable.",
        "Pour la CMI, le premier recours va au président du département. Ensuite, le tribunal judiciaire juge les cartes invalidité et priorité. Le tribunal administratif juge la carte stationnement.",
        "Pour la RQTH, c’est le tribunal administratif. Pour un autre droit, demandez à la MDPH."
       ]
@@ -838,7 +860,8 @@
       "sp_aah",
       "sp_cmi",
       "mph_dossier",
-      "sp_rqth"
+      "sp_rqth",
+      "casf_r241_33"
      ]
     }
    ],
@@ -890,9 +913,9 @@
     {
      "question": "Quel est le montant maximum de l’AAH depuis avril 2026 ?",
      "choix": [
-      "860 €",
+      "1 004,59 €",
       "1 041,59 €",
-      "1 400 €"
+      "1 041,95 €"
      ],
      "bonne": 1,
      "explication": "Le décret du 30 mars 2026 fixe 1 041,59 € par mois.",
@@ -904,8 +927,8 @@
      "question": "Quel âge maximum doit avoir le certificat médical ?",
      "choix": [
       "12 mois",
-      "3 ans",
-      "5 ans"
+      "18 mois",
+      "24 mois"
      ],
      "bonne": 0,
      "explication": "Le certificat doit avoir moins de 12 mois.",
@@ -916,9 +939,9 @@
     {
      "question": "Que faire d’abord après un refus d’AAH ?",
      "choix": [
-      "Saisir directement le tribunal",
-      "Attendre 1 an",
-      "Faire un recours auprès de la MDPH"
+      "Saisir le tribunal du domicile",
+      "Déposer une nouvelle demande d’AAH",
+      "Déposer un recours administratif auprès de la MDPH"
      ],
      "bonne": 2,
      "explication": "Le recours à la MDPH est obligatoire avant le tribunal.",
@@ -927,7 +950,9 @@
      ]
     }
    ],
-   "droit": true
+   "droit": true,
+   "question": "Quelles difficultés décrire dans une demande de droits ?",
+   "reprise": "Associer une difficulté à une aide possible. Nommer la pièce qui permettrait de documenter la demande."
   },
   {
    "id": "vivre",
@@ -985,6 +1010,14 @@
     "incertain": [
      "L’offre près de chez lui reste à vérifier.",
      "Le résultat dépend aussi de la qualité de l’accompagnement."
+    ],
+    "titre": "M. R. veut travailler et dort chez des amis",
+    "question_suite": "Que sauriez-vous proposer en partant du projet de M. R. ?",
+    "activite": "Écrire une première question pour M. R. En binôme, distinguer son choix des inquiétudes de son proche.",
+    "piste": "Le souhait de travailler vient de M. R. Le logement et l’emploi peuvent être explorés avec lui.",
+    "sources": [
+     "strategie",
+     "suijkerbuijk2017"
     ]
    },
    "ecrans": [
@@ -1354,9 +1387,9 @@
     {
      "question": "Qui anime un GEM ?",
      "choix": [
-      "Ses adhérents, en association",
-      "La CDAPH",
-      "Un hôpital"
+      "Les adhérents réunis dans une association",
+      "La commission des droits",
+      "L’équipe du service de psychiatrie"
      ],
      "bonne": 0,
      "explication": "Un GEM est une association animée par ses adhérents.",
@@ -1367,9 +1400,9 @@
     {
      "question": "Qu’a montré l’essai « Un chez-soi d’abord » ?",
      "choix": [
-      "La fin des symptômes",
-      "La fin des hospitalisations",
-      "Moins de journées à l’hôpital"
+      "Une baisse des symptômes",
+      "Une baisse des admissions aux urgences",
+      "Moins de jours à l’hôpital"
      ],
      "bonne": 2,
      "explication": "Les journées d’hôpital ont diminué, sans disparaître.",
@@ -1380,9 +1413,9 @@
     {
      "question": "Quel principe définit le soutien individuel à l’emploi ?",
      "choix": [
-      "Attendre la fin des symptômes",
+      "Attendre la disparition des symptômes",
       "Chercher vite un emploi, puis soutenir",
-      "Travailler d’abord en atelier protégé"
+      "Commencer par un atelier de travail protégé"
      ],
      "bonne": 1,
      "explication": "La recherche d’un emploi commence vite. Le soutien continue après l’embauche.",
@@ -1391,7 +1424,9 @@
       "suijkerbuijk2017"
      ]
     }
-   ]
+   ],
+   "question": "Quelles aides envisager autour du logement et du travail ?",
+   "reprise": "Reprendre le cas et proposer un premier contact. Indiquer ce qui reste à vérifier localement."
   },
   {
    "id": "proteger",
@@ -1403,14 +1438,6 @@
     "Citer des droits gardés sous curatelle ou tutelle."
    ],
    "vrai_faux": [
-    {
-     "affirmation": "Une personne en tutelle peut voter.",
-     "reponse": true,
-     "explication": "Elle vote elle-même.",
-     "sources": [
-      "sp_tutelle"
-     ]
-    },
     {
      "affirmation": "En curatelle, se marier demande l’accord du juge.",
      "reponse": false,
@@ -1425,6 +1452,14 @@
      "explication": "Un juge peut l’imposer. Le contrat concerne la MASP.",
      "sources": [
       "sp_masp"
+     ]
+    },
+    {
+     "affirmation": "Une personne en tutelle peut voter.",
+     "reponse": true,
+     "explication": "Elle vote elle-même.",
+     "sources": [
+      "sp_tutelle"
      ]
     }
    ],
@@ -1450,6 +1485,15 @@
     "incertain": [
      "Le risque d’une nouvelle crise reste inconnu.",
      "Seul le juge décide, avec un certificat médical."
+    ],
+    "titre": "La fille de Mme T. demande une tutelle",
+    "question_suite": "Que faudrait-il encore savoir avant d’envisager une mesure ?",
+    "activite": "Relever ce que Mme T. gère aujourd’hui. Formuler une question sur ce qu’elle voudrait en cas de nouvelle crise.",
+    "piste": "Les dépenses ont eu lieu pendant une crise. Aujourd’hui, Mme T. suit ses comptes. Ses souhaits restent à recueillir.",
+    "sources": [
+     "civil425",
+     "has2022",
+     "justice_mpf"
     ]
    },
    "ecrans": [
@@ -1857,11 +1901,11 @@
    ],
    "quiz": [
     {
-     "question": "Quelle mesure judiciaire dure au plus 2 ans ?",
+     "question": "Quelle mesure dure au plus un an, renouvelable une fois ?",
      "choix": [
-      "La tutelle",
+      "La tutelle d’une personne majeure",
       "La sauvegarde de justice",
-      "La curatelle renforcée"
+      "La curatelle judiciaire renforcée"
      ],
      "bonne": 1,
      "explication": "La sauvegarde de justice dure au plus 2 ans.",
@@ -1874,7 +1918,7 @@
      "choix": [
       "La famille seule",
       "Le médecin seul",
-      "Le juge"
+      "Le juge, qui statue sur la demande"
      ],
      "bonne": 2,
      "explication": "Le juge des contentieux de la protection décide.",
@@ -1885,7 +1929,7 @@
     {
      "question": "Que peut faire une personne en tutelle ?",
      "choix": [
-      "Voter elle-même",
+      "Continuer à voter en son nom aux élections",
       "Laisser son tuteur voter à sa place",
       "Faire un testament sans le juge"
      ],
@@ -1896,7 +1940,9 @@
      ]
     }
    ],
-   "droit": true
+   "droit": true,
+   "question": "Comment choisir une protection qui respecte la décision de la personne ?",
+   "reprise": "Reprendre le cas et nommer une solution à examiner avec Mme T. avant toute mesure plus contraignante."
   }
  ],
  "glossaire": {
@@ -2364,6 +2410,14 @@
    "doi": null,
    "nature": "page officielle",
    "court": "3114, que dire"
+  },
+  "casf_r241_33": {
+   "apa": "Code de l’action sociale et des familles. (2019). Article R. 241-33. Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037551602",
+   "doi": null,
+   "nature": "texte réglementaire",
+   "court": "Légifrance, art. R. 241-33",
+   "droit": true
   }
  },
  "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",
