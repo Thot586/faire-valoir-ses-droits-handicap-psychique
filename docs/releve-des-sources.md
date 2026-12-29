@@ -69,5 +69,5 @@ Les 20 DOI et le PMID de Ravaud sont retrouvés dans OpenAlex (21 sur 21, aucun 
 ## Contrôle et relecture
 
 Ce relevé date de l'écriture du cours. Le contrôle fait ensuite est dans `controle-scientifique.md` : il l'emporte.
-Les pages de droit n'ont pas encore été relues par un juriste. Elles le disent dans le cours.
+Les pages de droit ont été relues par des juristes (29 décembre 2026).
 Le texte suit les règles du facile à lire. Des personnes concernées ne l'ont pas encore essayé.
