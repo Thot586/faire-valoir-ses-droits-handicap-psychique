@@ -56,7 +56,7 @@
      "Sa situation peut relever d’un handicap, malgré une bonne conversation.",
      "Lui dire : « 8 mois sans ouvrir le courrier, ça doit peser. Qu’est-ce qui bloque ? »",
      "L’évaluation regarde la vie quotidienne sur la durée, avec des exemples datés.",
-     "S’il est d’accord, préparer avec lui une demande à la maison du handicap."
+     "Avec son accord, préparer ensemble la demande à la maison du handicap."
     ],
     "incertain": [
      "Son taux d’incapacité reste à évaluer.",
@@ -122,7 +122,7 @@
      ],
      "schema": {
       "type": "etapes",
-      "titre": "Les 3 éléments de la définition",
+      "titre": "La définition légale du handicap",
       "items": [
        {
         "titre": "Des fonctions altérées",
@@ -149,7 +149,7 @@
      "critique": {
       "force": 4,
       "texte": [
-       "C’est un texte de loi. Il fixe un droit, pas une mesure scientifique.",
+       "La loi fixe un droit. Elle ne fournit pas de mesure scientifique.",
        "Les mots « substantielle » et « durable » demandent une appréciation au cas par cas."
       ]
      },
@@ -168,7 +168,7 @@
      ],
      "schema": {
       "type": "frise",
-      "titre": "4 repères",
+      "titre": "Les lois et les classifications du handicap",
       "items": [
        {
         "date": "1975",
@@ -375,7 +375,7 @@
       "pourquoi": "Le mieux du jour est reconnu. Les difficultés qui durent sont dites aussi.",
       "bloque": {
        "si": "Si les mots ne viennent pas pendant la consultation :",
-       "alors": "tendez une feuille préparée avant. Notez-y 3 situations récentes, avec leur date."
+       "alors": "remettre au médecin la feuille préparée avant la consultation. Elle décrit 3 situations récentes avec leurs dates."
       }
      },
      {
@@ -384,7 +384,7 @@
       "pourquoi": "La fatigue du frère est reconnue avant l’explication. La personne n’est pas accusée.",
       "bloque": {
        "si": "Si le frère répond que c’est de la paresse :",
-       "alors": "avec son accord, notez les gestes du quotidien pendant 2 semaines. Marquez ce qui est fait seul, avec aide, ou pas du tout."
+       "alors": "avec son accord, décrire les gestes du quotidien pendant 2 semaines. Pour chaque geste, préciser si la personne a besoin d’aide. Indiquer aussi les gestes qu’elle ne fait pas."
       }
      },
      {
@@ -505,7 +505,7 @@
      "Son compagnon gagne un bon salaire."
     ],
     "issue": [
-     "Lui dire : « Perdre son travail secoue beaucoup. Voyons ensemble ce que vous pouvez demander. »",
+     "Lui dire : « Qu’est-ce qui a changé depuis la perte de votre emploi ? Quelles aides souhaitez-vous demander ? »",
      "Le dossier peut demander l’AAH, la PCH et la RQTH.",
      "Le salaire du compagnon ne bloque pas l’AAH.",
      "Prendre rendez-vous pour un certificat de moins de 12 mois.",
@@ -849,7 +849,7 @@
      "detail": {
       "titre": "Autres décisions",
       "texte": [
-       "Si la CDAPH se tait plus de 4 mois, la demande est refusée.",
+       "Le silence de la CDAPH au-delà de 4 mois vaut refus.",
        "Le délai commence quand la demande est recevable.",
        "Pour la CMI, le premier recours va au président du département. Ensuite, le tribunal judiciaire juge les cartes invalidité et priorité. Le tribunal administratif juge la carte stationnement.",
        "Pour la RQTH, c’est le tribunal administratif. Pour un autre droit, demandez à la MDPH."
@@ -883,7 +883,7 @@
       "pourquoi": "Votre gêne est dite, puis 2 questions précises. Pour une première demande, seules vos ressources comptent.",
       "bloque": {
        "si": "Si la réponse reste floue :",
-       "alors": "demandez un rendez-vous et notez sa date. L’équipe de la MDPH peut aider à écrire la partie « vie quotidienne »."
+       "alors": "demander un rendez-vous et noter sa date. L’équipe de la MDPH peut aider à écrire la partie « vie quotidienne »."
       }
      },
      {
@@ -1058,7 +1058,7 @@
        "Un taux de 80 % est une condition possible pour l’aide qui paie le service.",
        "Sinon, il faut ne pas pouvoir travailler à cause du handicap.",
        "Les règles précises dépendent aussi du département.",
-       "En cas de doute, faites la demande. La MDPH vous répond."
+       "En cas de doute, vous pouvez déposer une demande. La MDPH vous répond."
       ]
      },
      "critique": null,
@@ -1118,7 +1118,7 @@
      ],
      "schema": {
       "type": "niveaux",
-      "titre": "Du plus autonome au plus entouré",
+      "titre": "L’accompagnement selon le logement",
       "items": [
        {
         "titre": "Logement ordinaire",
@@ -1259,7 +1259,7 @@
      ],
      "schema": {
       "type": "tableau",
-      "titre": "Les 3 voies",
+      "titre": "Les possibilités de travail",
       "entetes": [
        "Voie",
        "Principe"
@@ -1650,7 +1650,7 @@
      ],
      "schema": {
       "type": "niveaux",
-      "titre": "Du plus léger au plus fort",
+      "titre": "Les mesures de protection juridique",
       "items": [
        {
         "titre": "Sauvegarde de justice",
@@ -1841,7 +1841,7 @@
       "force": 1,
       "texte": [
        "Il s’agit d’un débat de droit et d’éthique. Il n’est pas tranché.",
-       "La critique de 2015 est une prise de position, pas une étude d’effets.",
+       "En 2015, les auteurs prennent position sans mesurer les effets.",
        "Pour les soins, la décision partagée est étudiée. Ses preuves restent surtout de faible certitude."
       ]
      },
@@ -1881,7 +1881,7 @@
       "pourquoi": "Le sentiment d’être écarté est reconnu. Le droit est dit clairement.",
       "bloque": {
        "si": "Si quelqu’un veut voter à sa place :",
-       "alors": "rappelez que la personne vote elle-même. Une procuration reste possible. Elle ne peut pas aller à un tuteur professionnel, ni au personnel de son établissement. Un salarié à domicile est exclu aussi."
+       "alors": "rappeler que la personne vote elle-même. Une procuration reste possible. Elle ne peut pas la donner à un tuteur professionnel. Cette interdiction concerne aussi le personnel de son établissement. Un salarié à domicile est exclu aussi."
       }
      }
     ],
